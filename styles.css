@@ -28,7 +28,11 @@ main { max-width: 1600px; margin: 0 auto; padding: 22px 28px 36px; }
 .table-scroll { width: 100%; overflow: auto; max-height: calc(100vh - 230px); min-height: 350px; border: 1px solid #d9d9d9; border-radius: 3px; scrollbar-color: #aaa #f1f1f1; }
 table { border-collapse: separate; border-spacing: 0; width: max-content; min-width: 100%; font-size: 12px; }
 th, td { height: 43px; padding: 0 12px; text-align: center; white-space: nowrap; border-right: 1px solid #e8e8e8; border-bottom: 1px solid #e8e8e8; }
-thead th { position: sticky; top: 0; z-index: 3; height: 62px; background: #f0efec; color: #343434; font-size: 10px; font-weight: 700; line-height: 1.25; white-space: normal; min-width: 94px; max-width: 115px; }
+thead th { position: sticky; top: 0; z-index: 3; height: 62px; background: #f0efec; color: #343434; font-size: 10px; font-weight: 700; line-height: 1.25; white-space: normal; min-width: 94px; max-width: 115px; vertical-align: middle; }
+thead tr.team-summary-row th { top: 62px; z-index: 4; height: 29px; min-width: 94px; max-width: 115px; padding: 3px 6px; background: #f8f7f4; color: #555; font-size: 9px; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+thead tr.team-summary-row:last-child th { top: 91px; background: #f3f2ee; }
+thead th[rowspan="3"] { vertical-align: middle; }
+thead .game-header { z-index: 5; }
 thead th .game-name { display: block; }
 thead th .sort-indicator { display: block; margin-top: 4px; color: #9a741d; font-size: 10px; }
 thead th.sortable { cursor: pointer; user-select: none; }
@@ -42,7 +46,7 @@ td.pick-cell.missing { color: #c5c5c5; font-weight: 400; }
 td.score-cell { font-weight: 700; }
 td.record-cell { color: #777; font-size: 11px; }
 .name-col { position: sticky; left: 0; width: var(--sticky-width); min-width: var(--sticky-width); max-width: var(--sticky-width); text-align: left; z-index: 2; box-shadow: 2px 0 4px rgba(0,0,0,.06); }
-thead .name-col { z-index: 5; background: #e7e5df; }
+thead .name-col { z-index: 8; background: #e7e5df; }
 tbody .name-col { background: #fff; }
 tbody tr:nth-child(even) .name-col { background: #fafafa; }
 tbody tr:hover .name-col { background: #f4f0e7; }

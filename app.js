@@ -27,19 +27,75 @@
     return Number.isNaN(d.getTime()) ? 'date unavailable' : d.toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
   }
   function buildHeader() {
-    const row = document.createElement('tr');
-    row.innerHTML = `<th class="name-col">Participant / Entry</th><th class="sortable" data-sort="__score">Overall<br>Score<span class="sort-indicator">${sort.key === '__score' ? (sort.direction === 'desc' ? '▼' : '▲') : ''}</span></th><th>Record</th>`;
+    const mainRow = document.createElement('tr');
+    const nameHeader = document.createElement('th');
+    nameHeader.className = 'name-col';
+    nameHeader.rowSpan = 3;
+    nameHeader.textContent = 'Participant / Entry';
+    mainRow.appendChild(nameHeader);
+
+    const scoreHeader = document.createElement('th');
+    scoreHeader.className = 'sortable';
+    scoreHeader.rowSpan = 3;
+    scoreHeader.dataset.sort = '__score';
+    scoreHeader.innerHTML = `Overall<br>Score<span class="sort-indicator">${sort.key === '__score' ? (sort.direction === 'desc' ? '▼' : '▲') : ''}</span>`;
+    mainRow.appendChild(scoreHeader);
+
+    const recordHeader = document.createElement('th');
+    recordHeader.rowSpan = 3;
+    recordHeader.textContent = 'Record';
+    mainRow.appendChild(recordHeader);
+
+    const teamOneRow = document.createElement('tr');
+    teamOneRow.className = 'team-summary-row';
+    const teamTwoRow = document.createElement('tr');
+    teamTwoRow.className = 'team-summary-row';
+
     data.games.forEach(game => {
       const th = document.createElement('th');
-      th.className = 'sortable';
+      th.className = 'sortable game-header';
       th.dataset.sort = game.id;
       const label = game.label.replace(' vs ', ' vs. ');
       const indicator = sort.key === game.id ? (sort.direction === 'desc' ? '▼' : '▲') : '';
       th.innerHTML = `<span class="game-name">${escapeHtml(label)}</span><span class="sort-indicator">${indicator}</span>`;
       th.title = `Sort entries by confidence points for ${label}`;
-      row.appendChild(th);
+      mainRow.appendChild(th);
+
+      const summaries = game.teams.map(team => {
+        const outcomeIds = new Set(team.outcomeIds || []);
+        const confidenceValues = [];
+        let count = 0;
+        data.entries.forEach(entry => {
+          const pick = entry.picks?.[game.id];
+          if (pick && outcomeIds.has(pick.outcomeId)) {
+            count += 1;
+            const confidence = Number(pick.confidence);
+            if (pick.confidence !== null && pick.confidence !== undefined && Number.isFinite(confidence)) {
+              confidenceValues.push(confidence);
+            }
+          }
+        });
+        const average = confidenceValues.length
+          ? (confidenceValues.reduce((total, value) => total + value, 0) / confidenceValues.length).toFixed(1)
+          : '—';
+        return { abbr: team.abbr || team.name, count, average };
+      });
+
+      [teamOneRow, teamTwoRow].forEach((summaryRow, index) => {
+        const summaryCell = document.createElement('th');
+        summaryCell.className = 'team-summary';
+        const summary = summaries[index];
+        summaryCell.textContent = summary
+          ? `${summary.abbr} (${summary.count}), ${summary.average}`
+          : '—';
+        summaryCell.title = summary
+          ? `${summary.count} entries picked ${summary.abbr}; average confidence ${summary.average}`
+          : 'Team pick summary unavailable';
+        summaryRow.appendChild(summaryCell);
+      });
     });
-    head.replaceChildren(row);
+
+    head.replaceChildren(mainRow, teamOneRow, teamTwoRow);
     head.querySelectorAll('[data-sort]').forEach(th => th.addEventListener('click', () => {
       const key = th.dataset.sort;
       sort = { key, direction: sort.key === key && sort.direction === 'desc' ? 'asc' : 'desc' };
