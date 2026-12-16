@@ -1,1121 +1,5 @@
 [
   {
-    "id": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
-    "eventId": "401874410",
-    "label": "Toledo vs Georgia Southern",
-    "teams": [
-      {
-        "name": "Toledo",
-        "abbr": "TOL",
-        "outcomeIds": [
-          "23633fe1-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Georgia Southern",
-        "abbr": "GASO",
-        "outcomeIds": [
-          "23633fe2-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "23633fe1-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "Toledo",
-        "abbr": "TOL"
-      },
-      "23633fe2-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "Georgia Southern",
-        "abbr": "GASO"
-      }
-    }
-  },
-  {
-    "id": "993e33a0-f1d3-11f1-b291-cf9a77883fca",
-    "eventId": "401874300",
-    "label": "Rose Bowl Winner vs Peach Bowl Winner",
-    "teams": [
-      {
-        "name": "Rose Bowl Winner",
-        "abbr": "ROSE",
-        "outcomeIds": [
-          "993e33a1-f1d3-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Peach Bowl Winner",
-        "abbr": "PEACH",
-        "outcomeIds": [
-          "993e33a2-f1d3-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "993e33a1-f1d3-11f1-b291-cf9a77883fca": {
-        "name": "Rose Bowl Winner",
-        "abbr": "ROSE"
-      },
-      "993e33a2-f1d3-11f1-b291-cf9a77883fca": {
-        "name": "Peach Bowl Winner",
-        "abbr": "PEACH"
-      }
-    }
-  },
-  {
-    "id": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
-    "eventId": "401874411",
-    "label": "Arizona State vs Washington",
-    "teams": [
-      {
-        "name": "Arizona State",
-        "abbr": "ASU",
-        "outcomeIds": [
-          "3c156c71-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Washington",
-        "abbr": "WASH",
-        "outcomeIds": [
-          "3c156c72-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "3c156c71-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "Arizona State",
-        "abbr": "ASU"
-      },
-      "3c156c72-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "Washington",
-        "abbr": "WASH"
-      }
-    }
-  },
-  {
-    "id": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
-    "eventId": "401874416",
-    "label": "San Diego State vs UNLV",
-    "teams": [
-      {
-        "name": "San Diego State",
-        "abbr": "SDSU",
-        "outcomeIds": [
-          "ce964e71-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "UNLV",
-        "abbr": "UNLV",
-        "outcomeIds": [
-          "ce964e72-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "ce964e71-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "San Diego State",
-        "abbr": "SDSU"
-      },
-      "ce964e72-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "UNLV",
-        "abbr": "UNLV"
-      }
-    }
-  },
-  {
-    "id": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
-    "eventId": "401874412",
-    "label": "Louisiana vs Jacksonville State",
-    "teams": [
-      {
-        "name": "Louisiana",
-        "abbr": "ULL",
-        "outcomeIds": [
-          "5de98ca1-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Jacksonville State",
-        "abbr": "JVST",
-        "outcomeIds": [
-          "5de98ca2-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "5de98ca1-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "Louisiana",
-        "abbr": "ULL"
-      },
-      "5de98ca2-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "Jacksonville State",
-        "abbr": "JVST"
-      }
-    }
-  },
-  {
-    "id": "677b7590-f1cd-11f1-b291-cf9a77883fca",
-    "eventId": "401874295",
-    "label": "Indiana vs BYU",
-    "teams": [
-      {
-        "name": "Indiana",
-        "abbr": "IND",
-        "outcomeIds": [
-          "677b9ca0-f1cd-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "BYU",
-        "abbr": "BYU",
-        "outcomeIds": [
-          "677b9ca1-f1cd-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "677b9ca0-f1cd-11f1-b291-cf9a77883fca": {
-        "name": "Indiana",
-        "abbr": "IND"
-      },
-      "677b9ca1-f1cd-11f1-b291-cf9a77883fca": {
-        "name": "BYU",
-        "abbr": "BYU"
-      }
-    }
-  },
-  {
-    "id": "0e3788b0-f1d3-11f1-a618-ab362c108947",
-    "eventId": "401923399",
-    "label": "Ohio vs North Dakota State",
-    "teams": [
-      {
-        "name": "Ohio",
-        "abbr": "OHIO",
-        "outcomeIds": [
-          "0e3788b1-f1d3-11f1-a618-ab362c108947"
-        ]
-      },
-      {
-        "name": "North Dakota State",
-        "abbr": "NDSU",
-        "outcomeIds": [
-          "0e3788b2-f1d3-11f1-a618-ab362c108947"
-        ]
-      }
-    ],
-    "outcomes": {
-      "0e3788b1-f1d3-11f1-a618-ab362c108947": {
-        "name": "Ohio",
-        "abbr": "OHIO"
-      },
-      "0e3788b2-f1d3-11f1-a618-ab362c108947": {
-        "name": "North Dakota State",
-        "abbr": "NDSU"
-      }
-    }
-  },
-  {
-    "id": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
-    "eventId": "401874297",
-    "label": "Boise State vs Texas",
-    "teams": [
-      {
-        "name": "Boise State",
-        "abbr": "BOIS",
-        "outcomeIds": [
-          "a5ec42f1-f1cd-11f1-afa2-c76bb6e63850"
-        ]
-      },
-      {
-        "name": "Texas",
-        "abbr": "TEX",
-        "outcomeIds": [
-          "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850"
-        ]
-      }
-    ],
-    "outcomes": {
-      "a5ec42f1-f1cd-11f1-afa2-c76bb6e63850": {
-        "name": "Boise State",
-        "abbr": "BOIS"
-      },
-      "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850": {
-        "name": "Texas",
-        "abbr": "TEX"
-      }
-    }
-  },
-  {
-    "id": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
-    "eventId": "401874406",
-    "label": "Cincinnati vs Alabama",
-    "teams": [
-      {
-        "name": "Cincinnati",
-        "abbr": "CIN",
-        "outcomeIds": [
-          "4b3db141-f1cd-11f1-afa2-c76bb6e63850"
-        ]
-      },
-      {
-        "name": "Alabama",
-        "abbr": "BAMA",
-        "outcomeIds": [
-          "4b3db142-f1cd-11f1-afa2-c76bb6e63850"
-        ]
-      }
-    ],
-    "outcomes": {
-      "4b3db141-f1cd-11f1-afa2-c76bb6e63850": {
-        "name": "Cincinnati",
-        "abbr": "CIN"
-      },
-      "4b3db142-f1cd-11f1-afa2-c76bb6e63850": {
-        "name": "Alabama",
-        "abbr": "BAMA"
-      }
-    }
-  },
-  {
-    "id": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
-    "eventId": "401874423",
-    "label": "Army vs Virginia Tech",
-    "teams": [
-      {
-        "name": "Army",
-        "abbr": "ARMY",
-        "outcomeIds": [
-          "54ccfac1-f1cf-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Virginia Tech",
-        "abbr": "VT",
-        "outcomeIds": [
-          "54ccfac2-f1cf-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "54ccfac1-f1cf-11f1-b291-cf9a77883fca": {
-        "name": "Army",
-        "abbr": "ARMY"
-      },
-      "54ccfac2-f1cf-11f1-b291-cf9a77883fca": {
-        "name": "Virginia Tech",
-        "abbr": "VT"
-      }
-    }
-  },
-  {
-    "id": "2390c640-f1d3-11f1-b291-cf9a77883fca",
-    "eventId": "401874395",
-    "label": "Iowa State vs LSU",
-    "teams": [
-      {
-        "name": "Iowa State",
-        "abbr": "ISU",
-        "outcomeIds": [
-          "2390c641-f1d3-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "LSU",
-        "abbr": "LSU",
-        "outcomeIds": [
-          "2390c642-f1d3-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "2390c641-f1d3-11f1-b291-cf9a77883fca": {
-        "name": "Iowa State",
-        "abbr": "ISU"
-      },
-      "2390c642-f1d3-11f1-b291-cf9a77883fca": {
-        "name": "LSU",
-        "abbr": "LSU"
-      }
-    }
-  },
-  {
-    "id": "88dcebe0-f1cf-11f1-a618-ab362c108947",
-    "eventId": "401874425",
-    "label": "Oklahoma State vs Clemson",
-    "teams": [
-      {
-        "name": "Oklahoma State",
-        "abbr": "OKST",
-        "outcomeIds": [
-          "88dcebe1-f1cf-11f1-a618-ab362c108947"
-        ]
-      },
-      {
-        "name": "Clemson",
-        "abbr": "CLEM",
-        "outcomeIds": [
-          "88dcebe2-f1cf-11f1-a618-ab362c108947"
-        ]
-      }
-    ],
-    "outcomes": {
-      "88dcebe1-f1cf-11f1-a618-ab362c108947": {
-        "name": "Oklahoma State",
-        "abbr": "OKST"
-      },
-      "88dcebe2-f1cf-11f1-a618-ab362c108947": {
-        "name": "Clemson",
-        "abbr": "CLEM"
-      }
-    }
-  },
-  {
-    "id": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
-    "eventId": "401874414",
-    "label": "Liberty vs New Mexico",
-    "teams": [
-      {
-        "name": "Liberty",
-        "abbr": "LIB",
-        "outcomeIds": [
-          "a7deceb1-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "New Mexico",
-        "abbr": "UNM",
-        "outcomeIds": [
-          "a7deceb2-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "a7deceb1-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "Liberty",
-        "abbr": "LIB"
-      },
-      "a7deceb2-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "New Mexico",
-        "abbr": "UNM"
-      }
-    }
-  },
-  {
-    "id": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
-    "eventId": "401874417",
-    "label": "Virginia vs Northwestern",
-    "teams": [
-      {
-        "name": "Virginia",
-        "abbr": "UVA",
-        "outcomeIds": [
-          "e15ad761-f1ce-11f1-afa2-c76bb6e63850"
-        ]
-      },
-      {
-        "name": "Northwestern",
-        "abbr": "NW",
-        "outcomeIds": [
-          "e15ad762-f1ce-11f1-afa2-c76bb6e63850"
-        ]
-      }
-    ],
-    "outcomes": {
-      "e15ad761-f1ce-11f1-afa2-c76bb6e63850": {
-        "name": "Virginia",
-        "abbr": "UVA"
-      },
-      "e15ad762-f1ce-11f1-afa2-c76bb6e63850": {
-        "name": "Northwestern",
-        "abbr": "NW"
-      }
-    }
-  },
-  {
-    "id": "761332d0-f1cf-11f1-a618-ab362c108947",
-    "eventId": "401874424",
-    "label": "East Carolina vs South Carolina",
-    "teams": [
-      {
-        "name": "East Carolina",
-        "abbr": "ECU",
-        "outcomeIds": [
-          "761332d1-f1cf-11f1-a618-ab362c108947"
-        ]
-      },
-      {
-        "name": "South Carolina",
-        "abbr": "SC",
-        "outcomeIds": [
-          "761332d2-f1cf-11f1-a618-ab362c108947"
-        ]
-      }
-    ],
-    "outcomes": {
-      "761332d1-f1cf-11f1-a618-ab362c108947": {
-        "name": "East Carolina",
-        "abbr": "ECU"
-      },
-      "761332d2-f1cf-11f1-a618-ab362c108947": {
-        "name": "South Carolina",
-        "abbr": "SC"
-      }
-    }
-  },
-  {
-    "id": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
-    "eventId": "401874432",
-    "label": "Oklahoma vs Wisconsin",
-    "teams": [
-      {
-        "name": "Oklahoma",
-        "abbr": "OU",
-        "outcomeIds": [
-          "f06edea1-f1d2-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Wisconsin",
-        "abbr": "WIS",
-        "outcomeIds": [
-          "f06edea2-f1d2-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "f06edea1-f1d2-11f1-b291-cf9a77883fca": {
-        "name": "Oklahoma",
-        "abbr": "OU"
-      },
-      "f06edea2-f1d2-11f1-b291-cf9a77883fca": {
-        "name": "Wisconsin",
-        "abbr": "WIS"
-      }
-    }
-  },
-  {
-    "id": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
-    "eventId": "401874431",
-    "label": "Baylor vs Missouri",
-    "teams": [
-      {
-        "name": "Baylor",
-        "abbr": "BAY",
-        "outcomeIds": [
-          "fcef5171-f1d0-11f1-afa2-c76bb6e63850"
-        ]
-      },
-      {
-        "name": "Missouri",
-        "abbr": "MIZ",
-        "outcomeIds": [
-          "fcef5172-f1d0-11f1-afa2-c76bb6e63850"
-        ]
-      }
-    ],
-    "outcomes": {
-      "fcef5171-f1d0-11f1-afa2-c76bb6e63850": {
-        "name": "Baylor",
-        "abbr": "BAY"
-      },
-      "fcef5172-f1d0-11f1-afa2-c76bb6e63850": {
-        "name": "Missouri",
-        "abbr": "MIZ"
-      }
-    }
-  },
-  {
-    "id": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
-    "eventId": "401874420",
-    "label": "Marshall vs Central Michigan",
-    "teams": [
-      {
-        "name": "Marshall",
-        "abbr": "MRSH",
-        "outcomeIds": [
-          "2fac95c1-f1cf-11f1-afa2-c76bb6e63850"
-        ]
-      },
-      {
-        "name": "Central Michigan",
-        "abbr": "CMU",
-        "outcomeIds": [
-          "2fac95c2-f1cf-11f1-afa2-c76bb6e63850"
-        ]
-      }
-    ],
-    "outcomes": {
-      "2fac95c1-f1cf-11f1-afa2-c76bb6e63850": {
-        "name": "Marshall",
-        "abbr": "MRSH"
-      },
-      "2fac95c2-f1cf-11f1-afa2-c76bb6e63850": {
-        "name": "Central Michigan",
-        "abbr": "CMU"
-      }
-    }
-  },
-  {
-    "id": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
-    "eventId": "401874426",
-    "label": "Houston vs Oregon",
-    "teams": [
-      {
-        "name": "Houston",
-        "abbr": "HOU",
-        "outcomeIds": [
-          "9d7c9d71-f1cf-11f1-afa2-c76bb6e63850"
-        ]
-      },
-      {
-        "name": "Oregon",
-        "abbr": "ORE",
-        "outcomeIds": [
-          "9d7c9d72-f1cf-11f1-afa2-c76bb6e63850"
-        ]
-      }
-    ],
-    "outcomes": {
-      "9d7c9d71-f1cf-11f1-afa2-c76bb6e63850": {
-        "name": "Houston",
-        "abbr": "HOU"
-      },
-      "9d7c9d72-f1cf-11f1-afa2-c76bb6e63850": {
-        "name": "Oregon",
-        "abbr": "ORE"
-      }
-    }
-  },
-  {
-    "id": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
-    "eventId": "401915245",
-    "label": "Stanford vs Oregon State",
-    "teams": [
-      {
-        "name": "Stanford",
-        "abbr": "STAN",
-        "outcomeIds": [
-          "8c2862d1-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Oregon State",
-        "abbr": "ORST",
-        "outcomeIds": [
-          "8c2862d2-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "8c2862d1-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "Stanford",
-        "abbr": "STAN"
-      },
-      "8c2862d2-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "Oregon State",
-        "abbr": "ORST"
-      }
-    }
-  },
-  {
-    "id": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
-    "eventId": "401874428",
-    "label": "Penn State vs Kentucky",
-    "teams": [
-      {
-        "name": "Penn State",
-        "abbr": "PSU",
-        "outcomeIds": [
-          "c67a3ca1-f1cf-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Kentucky",
-        "abbr": "UK",
-        "outcomeIds": [
-          "c67a3ca2-f1cf-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "c67a3ca1-f1cf-11f1-b291-cf9a77883fca": {
-        "name": "Penn State",
-        "abbr": "PSU"
-      },
-      "c67a3ca2-f1cf-11f1-b291-cf9a77883fca": {
-        "name": "Kentucky",
-        "abbr": "UK"
-      }
-    }
-  },
-  {
-    "id": "fda4faf0-f1d2-11f1-a618-ab362c108947",
-    "eventId": "401874433",
-    "label": "Memphis vs Louisiana Tech",
-    "teams": [
-      {
-        "name": "Memphis",
-        "abbr": "MEM",
-        "outcomeIds": [
-          "fda4faf1-f1d2-11f1-a618-ab362c108947"
-        ]
-      },
-      {
-        "name": "Louisiana Tech",
-        "abbr": "LT",
-        "outcomeIds": [
-          "fda4faf2-f1d2-11f1-a618-ab362c108947"
-        ]
-      }
-    ],
-    "outcomes": {
-      "fda4faf1-f1d2-11f1-a618-ab362c108947": {
-        "name": "Memphis",
-        "abbr": "MEM"
-      },
-      "fda4faf2-f1d2-11f1-a618-ab362c108947": {
-        "name": "Louisiana Tech",
-        "abbr": "LT"
-      }
-    }
-  },
-  {
-    "id": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
-    "eventId": "401874298",
-    "label": "Texas Tech vs Miami",
-    "teams": [
-      {
-        "name": "Texas Tech",
-        "abbr": "TTU",
-        "outcomeIds": [
-          "c5be9fb1-f1cd-11f1-a618-ab362c108947"
-        ]
-      },
-      {
-        "name": "Miami",
-        "abbr": "MIA",
-        "outcomeIds": [
-          "c5be9fb2-f1cd-11f1-a618-ab362c108947"
-        ]
-      }
-    ],
-    "outcomes": {
-      "c5be9fb1-f1cd-11f1-a618-ab362c108947": {
-        "name": "Texas Tech",
-        "abbr": "TTU"
-      },
-      "c5be9fb2-f1cd-11f1-a618-ab362c108947": {
-        "name": "Miami",
-        "abbr": "MIA"
-      }
-    }
-  },
-  {
-    "id": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
-    "eventId": "401874429",
-    "label": "Florida vs Nebraska",
-    "teams": [
-      {
-        "name": "Florida",
-        "abbr": "FLA",
-        "outcomeIds": [
-          "c641ab01-f1d0-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Nebraska",
-        "abbr": "NEB",
-        "outcomeIds": [
-          "c641ab02-f1d0-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "c641ab01-f1d0-11f1-b291-cf9a77883fca": {
-        "name": "Florida",
-        "abbr": "FLA"
-      },
-      "c641ab02-f1d0-11f1-b291-cf9a77883fca": {
-        "name": "Nebraska",
-        "abbr": "NEB"
-      }
-    }
-  },
-  {
-    "id": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
-    "eventId": "401874427",
-    "label": "Louisville vs Auburn",
-    "teams": [
-      {
-        "name": "Louisville",
-        "abbr": "LOU",
-        "outcomeIds": [
-          "b3dff801-f1cf-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Auburn",
-        "abbr": "AUB",
-        "outcomeIds": [
-          "b3dff802-f1cf-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "b3dff801-f1cf-11f1-b291-cf9a77883fca": {
-        "name": "Louisville",
-        "abbr": "LOU"
-      },
-      "b3dff802-f1cf-11f1-b291-cf9a77883fca": {
-        "name": "Auburn",
-        "abbr": "AUB"
-      }
-    }
-  },
-  {
-    "id": "45228310-f1cf-11f1-a618-ab362c108947",
-    "eventId": "401874422",
-    "label": "Minnesota vs UCF",
-    "teams": [
-      {
-        "name": "Minnesota",
-        "abbr": "MINN",
-        "outcomeIds": [
-          "45228311-f1cf-11f1-a618-ab362c108947"
-        ]
-      },
-      {
-        "name": "UCF",
-        "abbr": "UCF",
-        "outcomeIds": [
-          "45228312-f1cf-11f1-a618-ab362c108947"
-        ]
-      }
-    ],
-    "outcomes": {
-      "45228311-f1cf-11f1-a618-ab362c108947": {
-        "name": "Minnesota",
-        "abbr": "MINN"
-      },
-      "45228312-f1cf-11f1-a618-ab362c108947": {
-        "name": "UCF",
-        "abbr": "UCF"
-      }
-    }
-  },
-  {
-    "id": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
-    "eventId": "401874419",
-    "label": "Illinois vs North Carolina",
-    "teams": [
-      {
-        "name": "Illinois",
-        "abbr": "ILL",
-        "outcomeIds": [
-          "1b059131-f1cf-11f1-afa2-c76bb6e63850"
-        ]
-      },
-      {
-        "name": "North Carolina",
-        "abbr": "UNC",
-        "outcomeIds": [
-          "1b059132-f1cf-11f1-afa2-c76bb6e63850"
-        ]
-      }
-    ],
-    "outcomes": {
-      "1b059131-f1cf-11f1-afa2-c76bb6e63850": {
-        "name": "Illinois",
-        "abbr": "ILL"
-      },
-      "1b059132-f1cf-11f1-afa2-c76bb6e63850": {
-        "name": "North Carolina",
-        "abbr": "UNC"
-      }
-    }
-  },
-  {
-    "id": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
-    "eventId": "401874396",
-    "label": "SMU vs UCLA",
-    "teams": [
-      {
-        "name": "SMU",
-        "abbr": "SMU",
-        "outcomeIds": [
-          "d83ec541-f1d0-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "UCLA",
-        "abbr": "UCLA",
-        "outcomeIds": [
-          "d83ec542-f1d0-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "d83ec541-f1d0-11f1-b291-cf9a77883fca": {
-        "name": "SMU",
-        "abbr": "SMU"
-      },
-      "d83ec542-f1d0-11f1-b291-cf9a77883fca": {
-        "name": "UCLA",
-        "abbr": "UCLA"
-      }
-    }
-  },
-  {
-    "id": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
-    "eventId": "401874409",
-    "label": "Delaware vs Miami (OH)",
-    "teams": [
-      {
-        "name": "Delaware",
-        "abbr": "DEL",
-        "outcomeIds": [
-          "1061fc11-f1ce-11f1-afa2-c76bb6e63850"
-        ]
-      },
-      {
-        "name": "Miami (OH)",
-        "abbr": "M-OH",
-        "outcomeIds": [
-          "1061fc12-f1ce-11f1-afa2-c76bb6e63850"
-        ]
-      }
-    ],
-    "outcomes": {
-      "1061fc11-f1ce-11f1-afa2-c76bb6e63850": {
-        "name": "Delaware",
-        "abbr": "DEL"
-      },
-      "1061fc12-f1ce-11f1-afa2-c76bb6e63850": {
-        "name": "Miami (OH)",
-        "abbr": "M-OH"
-      }
-    }
-  },
-  {
-    "id": "f6942650-f1cd-11f1-b291-cf9a77883fca",
-    "eventId": "401874408",
-    "label": "Western Michigan vs Texas State",
-    "teams": [
-      {
-        "name": "Western Michigan",
-        "abbr": "WMU",
-        "outcomeIds": [
-          "f6942651-f1cd-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Texas State",
-        "abbr": "TXST",
-        "outcomeIds": [
-          "f6942652-f1cd-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "f6942651-f1cd-11f1-b291-cf9a77883fca": {
-        "name": "Western Michigan",
-        "abbr": "WMU"
-      },
-      "f6942652-f1cd-11f1-b291-cf9a77883fca": {
-        "name": "Texas State",
-        "abbr": "TXST"
-      }
-    }
-  },
-  {
-    "id": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
-    "eventId": "401874405",
-    "label": "UConn vs Florida Atlantic",
-    "teams": [
-      {
-        "name": "UConn",
-        "abbr": "CONN",
-        "outcomeIds": [
-          "347c3121-f1cd-11f1-afa2-c76bb6e63850"
-        ]
-      },
-      {
-        "name": "Florida Atlantic",
-        "abbr": "FAU",
-        "outcomeIds": [
-          "347c3122-f1cd-11f1-afa2-c76bb6e63850"
-        ]
-      }
-    ],
-    "outcomes": {
-      "347c3121-f1cd-11f1-afa2-c76bb6e63850": {
-        "name": "UConn",
-        "abbr": "CONN"
-      },
-      "347c3122-f1cd-11f1-afa2-c76bb6e63850": {
-        "name": "Florida Atlantic",
-        "abbr": "FAU"
-      }
-    }
-  },
-  {
-    "id": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
-    "eventId": "401874430",
-    "label": "USC vs Ole Miss",
-    "teams": [
-      {
-        "name": "USC",
-        "abbr": "USC",
-        "outcomeIds": [
-          "ec512af1-f1d0-11f1-afa2-c76bb6e63850"
-        ]
-      },
-      {
-        "name": "Ole Miss",
-        "abbr": "MISS",
-        "outcomeIds": [
-          "ec512af2-f1d0-11f1-afa2-c76bb6e63850"
-        ]
-      }
-    ],
-    "outcomes": {
-      "ec512af1-f1d0-11f1-afa2-c76bb6e63850": {
-        "name": "USC",
-        "abbr": "USC"
-      },
-      "ec512af2-f1d0-11f1-afa2-c76bb6e63850": {
-        "name": "Ole Miss",
-        "abbr": "MISS"
-      }
-    }
-  },
-  {
-    "id": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
-    "eventId": "401874320",
-    "label": "IOWA/TEN vs Notre Dame",
-    "teams": [
-      {
-        "name": "IOWA/TEN",
-        "abbr": "IOWA/TEN",
-        "outcomeIds": [
-          "35116f71-f1d1-11f1-afa2-c76bb6e63850"
-        ]
-      },
-      {
-        "name": "Notre Dame",
-        "abbr": "NOTRED",
-        "outcomeIds": [
-          "35116f72-f1d1-11f1-afa2-c76bb6e63850"
-        ]
-      }
-    ],
-    "outcomes": {
-      "35116f71-f1d1-11f1-afa2-c76bb6e63850": {
-        "name": "IOWA/TEN",
-        "abbr": "IOWA/TEN"
-      },
-      "35116f72-f1d1-11f1-afa2-c76bb6e63850": {
-        "name": "Notre Dame",
-        "abbr": "NOTRED"
-      }
-    }
-  },
-  {
-    "id": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
-    "eventId": "401915453",
-    "label": "Duke vs Arizona",
-    "teams": [
-      {
-        "name": "Duke",
-        "abbr": "DUKE",
-        "outcomeIds": [
-          "63f98fe1-f1cf-11f1-afa2-c76bb6e63850"
-        ]
-      },
-      {
-        "name": "Arizona",
-        "abbr": "ARIZ",
-        "outcomeIds": [
-          "63f98fe2-f1cf-11f1-afa2-c76bb6e63850"
-        ]
-      }
-    ],
-    "outcomes": {
-      "63f98fe1-f1cf-11f1-afa2-c76bb6e63850": {
-        "name": "Duke",
-        "abbr": "DUKE"
-      },
-      "63f98fe2-f1cf-11f1-afa2-c76bb6e63850": {
-        "name": "Arizona",
-        "abbr": "ARIZ"
-      }
-    }
-  },
-  {
-    "id": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
-    "eventId": "401874404",
-    "label": "North Texas vs Buffalo",
-    "teams": [
-      {
-        "name": "North Texas",
-        "abbr": "UNT",
-        "outcomeIds": [
-          "0523fbb1-f1cd-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Buffalo",
-        "abbr": "BUFF",
-        "outcomeIds": [
-          "0523fbb2-f1cd-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "0523fbb1-f1cd-11f1-b291-cf9a77883fca": {
-        "name": "North Texas",
-        "abbr": "UNT"
-      },
-      "0523fbb2-f1cd-11f1-b291-cf9a77883fca": {
-        "name": "Buffalo",
-        "abbr": "BUFF"
-      }
-    }
-  },
-  {
-    "id": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
-    "eventId": "401874407",
-    "label": "App State vs Middle Tennessee",
-    "teams": [
-      {
-        "name": "App State",
-        "abbr": "APP",
-        "outcomeIds": [
-          "e1730fc1-f1cd-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Middle Tennessee",
-        "abbr": "MTSU",
-        "outcomeIds": [
-          "e1730fc2-f1cd-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "e1730fc1-f1cd-11f1-b291-cf9a77883fca": {
-        "name": "App State",
-        "abbr": "APP"
-      },
-      "e1730fc2-f1cd-11f1-b291-cf9a77883fca": {
-        "name": "Middle Tennessee",
-        "abbr": "MTSU"
-      }
-    }
-  },
-  {
     "id": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
     "eventId": "401874421",
     "label": "Prairie View A&M vs South Carolina State",
@@ -1143,254 +27,6 @@
       "b5a26fe2-f1cc-11f1-a618-ab362c108947": {
         "name": "South Carolina State",
         "abbr": "SCST"
-      }
-    }
-  },
-  {
-    "id": "711562e0-f1ce-11f1-b291-cf9a77883fca",
-    "eventId": "401874413",
-    "label": "UTSA vs Air Force",
-    "teams": [
-      {
-        "name": "UTSA",
-        "abbr": "UTSA",
-        "outcomeIds": [
-          "711562e1-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Air Force",
-        "abbr": "AF",
-        "outcomeIds": [
-          "711562e2-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "711562e1-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "UTSA",
-        "abbr": "UTSA"
-      },
-      "711562e2-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "Air Force",
-        "abbr": "AF"
-      }
-    }
-  },
-  {
-    "id": "bd948420-f1ce-11f1-b291-cf9a77883fca",
-    "eventId": "401874415",
-    "label": "Wyoming vs Tulane",
-    "teams": [
-      {
-        "name": "Wyoming",
-        "abbr": "WYO",
-        "outcomeIds": [
-          "bd948421-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Tulane",
-        "abbr": "TULN",
-        "outcomeIds": [
-          "bd948422-f1ce-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "bd948421-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "Wyoming",
-        "abbr": "WYO"
-      },
-      "bd948422-f1ce-11f1-b291-cf9a77883fca": {
-        "name": "Tulane",
-        "abbr": "TULN"
-      }
-    }
-  },
-  {
-    "id": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
-    "eventId": "401874418",
-    "label": "James Madison vs Pittsburgh",
-    "teams": [
-      {
-        "name": "James Madison",
-        "abbr": "JMU",
-        "outcomeIds": [
-          "0901e741-f1cf-11f1-afa2-c76bb6e63850"
-        ]
-      },
-      {
-        "name": "Pittsburgh",
-        "abbr": "PITT",
-        "outcomeIds": [
-          "0901e742-f1cf-11f1-afa2-c76bb6e63850"
-        ]
-      }
-    ],
-    "outcomes": {
-      "0901e741-f1cf-11f1-afa2-c76bb6e63850": {
-        "name": "James Madison",
-        "abbr": "JMU"
-      },
-      "0901e742-f1cf-11f1-afa2-c76bb6e63850": {
-        "name": "Pittsburgh",
-        "abbr": "PITT"
-      }
-    }
-  },
-  {
-    "id": "918a84c0-f1cd-11f1-a618-ab362c108947",
-    "eventId": "401874296",
-    "label": "Iowa vs Tennessee",
-    "teams": [
-      {
-        "name": "Iowa",
-        "abbr": "IOWA",
-        "outcomeIds": [
-          "918a84c1-f1cd-11f1-a618-ab362c108947"
-        ]
-      },
-      {
-        "name": "Tennessee",
-        "abbr": "TENN",
-        "outcomeIds": [
-          "918a84c2-f1cd-11f1-a618-ab362c108947"
-        ]
-      }
-    ],
-    "outcomes": {
-      "918a84c1-f1cd-11f1-a618-ab362c108947": {
-        "name": "Iowa",
-        "abbr": "IOWA"
-      },
-      "918a84c2-f1cd-11f1-a618-ab362c108947": {
-        "name": "Tennessee",
-        "abbr": "TENN"
-      }
-    }
-  },
-  {
-    "id": "dd74f860-f1d3-11f1-a618-ab362c108947",
-    "eventId": "401874301",
-    "label": "Cotton Bowl Classic Winner vs Fiesta Bowl Winner",
-    "teams": [
-      {
-        "name": "Cotton Bowl Classic Winner",
-        "abbr": "COTTON",
-        "outcomeIds": [
-          "dd74f861-f1d3-11f1-a618-ab362c108947"
-        ]
-      },
-      {
-        "name": "Fiesta Bowl Winner",
-        "abbr": "FIESTA",
-        "outcomeIds": [
-          "dd74f862-f1d3-11f1-a618-ab362c108947"
-        ]
-      }
-    ],
-    "outcomes": {
-      "dd74f861-f1d3-11f1-a618-ab362c108947": {
-        "name": "Cotton Bowl Classic Winner",
-        "abbr": "COTTON"
-      },
-      "dd74f862-f1d3-11f1-a618-ab362c108947": {
-        "name": "Fiesta Bowl Winner",
-        "abbr": "FIESTA"
-      }
-    }
-  },
-  {
-    "id": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-    "eventId": "401874321",
-    "label": "BOIS/TEX vs Wake Forest",
-    "teams": [
-      {
-        "name": "BOIS/TEX",
-        "abbr": "BOIS/TEX",
-        "outcomeIds": [
-          "ce032ed1-f1d1-11f1-912a-fb16f022341b"
-        ]
-      },
-      {
-        "name": "Wake Forest",
-        "abbr": "WAKEFO",
-        "outcomeIds": [
-          "ce032ed2-f1d1-11f1-912a-fb16f022341b"
-        ]
-      }
-    ],
-    "outcomes": {
-      "ce032ed1-f1d1-11f1-912a-fb16f022341b": {
-        "name": "BOIS/TEX",
-        "abbr": "BOIS/TEX"
-      },
-      "ce032ed2-f1d1-11f1-912a-fb16f022341b": {
-        "name": "Wake Forest",
-        "abbr": "WAKEFO"
-      }
-    }
-  },
-  {
-    "id": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "eventId": "401874322",
-    "label": "Sugar Bowl Winner vs Orange Bowl Winner",
-    "teams": [
-      {
-        "name": "Sugar Bowl Winner",
-        "abbr": "SUGAR",
-        "outcomeIds": [
-          "277202a1-f1d4-11f1-a618-ab362c108947"
-        ]
-      },
-      {
-        "name": "Orange Bowl Winner",
-        "abbr": "ORANGE",
-        "outcomeIds": [
-          "277202a2-f1d4-11f1-a618-ab362c108947"
-        ]
-      }
-    ],
-    "outcomes": {
-      "277202a1-f1d4-11f1-a618-ab362c108947": {
-        "name": "Sugar Bowl Winner",
-        "abbr": "SUGAR"
-      },
-      "277202a2-f1d4-11f1-a618-ab362c108947": {
-        "name": "Orange Bowl Winner",
-        "abbr": "ORANGE"
-      }
-    }
-  },
-  {
-    "id": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
-    "eventId": "401874299",
-    "label": "TTU/MIA vs Utah",
-    "teams": [
-      {
-        "name": "TTU/MIA",
-        "abbr": "TTU/MIA",
-        "outcomeIds": [
-          "b2b2cd31-f1d0-11f1-b291-cf9a77883fca"
-        ]
-      },
-      {
-        "name": "Utah",
-        "abbr": "UTAH",
-        "outcomeIds": [
-          "b2b2cd32-f1d0-11f1-b291-cf9a77883fca"
-        ]
-      }
-    ],
-    "outcomes": {
-      "b2b2cd31-f1d0-11f1-b291-cf9a77883fca": {
-        "name": "TTU/MIA",
-        "abbr": "TTU/MIA"
-      },
-      "b2b2cd32-f1d0-11f1-b291-cf9a77883fca": {
-        "name": "Utah",
-        "abbr": "UTAH"
       }
     }
   },
@@ -1426,6 +62,1122 @@
     }
   },
   {
+    "id": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
+    "eventId": "401874404",
+    "label": "North Texas vs Buffalo",
+    "teams": [
+      {
+        "name": "North Texas",
+        "abbr": "UNT",
+        "outcomeIds": [
+          "0523fbb1-f1cd-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Buffalo",
+        "abbr": "BUFF",
+        "outcomeIds": [
+          "0523fbb2-f1cd-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "0523fbb1-f1cd-11f1-b291-cf9a77883fca": {
+        "name": "North Texas",
+        "abbr": "UNT"
+      },
+      "0523fbb2-f1cd-11f1-b291-cf9a77883fca": {
+        "name": "Buffalo",
+        "abbr": "BUFF"
+      }
+    }
+  },
+  {
+    "id": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
+    "eventId": "401874405",
+    "label": "UConn vs Florida Atlantic",
+    "teams": [
+      {
+        "name": "UConn",
+        "abbr": "CONN",
+        "outcomeIds": [
+          "347c3121-f1cd-11f1-afa2-c76bb6e63850"
+        ]
+      },
+      {
+        "name": "Florida Atlantic",
+        "abbr": "FAU",
+        "outcomeIds": [
+          "347c3122-f1cd-11f1-afa2-c76bb6e63850"
+        ]
+      }
+    ],
+    "outcomes": {
+      "347c3121-f1cd-11f1-afa2-c76bb6e63850": {
+        "name": "UConn",
+        "abbr": "CONN"
+      },
+      "347c3122-f1cd-11f1-afa2-c76bb6e63850": {
+        "name": "Florida Atlantic",
+        "abbr": "FAU"
+      }
+    }
+  },
+  {
+    "id": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
+    "eventId": "401874406",
+    "label": "Cincinnati vs Alabama",
+    "teams": [
+      {
+        "name": "Cincinnati",
+        "abbr": "CIN",
+        "outcomeIds": [
+          "4b3db141-f1cd-11f1-afa2-c76bb6e63850"
+        ]
+      },
+      {
+        "name": "Alabama",
+        "abbr": "BAMA",
+        "outcomeIds": [
+          "4b3db142-f1cd-11f1-afa2-c76bb6e63850"
+        ]
+      }
+    ],
+    "outcomes": {
+      "4b3db141-f1cd-11f1-afa2-c76bb6e63850": {
+        "name": "Cincinnati",
+        "abbr": "CIN"
+      },
+      "4b3db142-f1cd-11f1-afa2-c76bb6e63850": {
+        "name": "Alabama",
+        "abbr": "BAMA"
+      }
+    }
+  },
+  {
+    "id": "677b7590-f1cd-11f1-b291-cf9a77883fca",
+    "eventId": "401874295",
+    "label": "Indiana vs BYU",
+    "teams": [
+      {
+        "name": "Indiana",
+        "abbr": "IND",
+        "outcomeIds": [
+          "677b9ca0-f1cd-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "BYU",
+        "abbr": "BYU",
+        "outcomeIds": [
+          "677b9ca1-f1cd-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "677b9ca0-f1cd-11f1-b291-cf9a77883fca": {
+        "name": "Indiana",
+        "abbr": "IND"
+      },
+      "677b9ca1-f1cd-11f1-b291-cf9a77883fca": {
+        "name": "BYU",
+        "abbr": "BYU"
+      }
+    }
+  },
+  {
+    "id": "918a84c0-f1cd-11f1-a618-ab362c108947",
+    "eventId": "401874296",
+    "label": "Iowa vs Tennessee",
+    "teams": [
+      {
+        "name": "Iowa",
+        "abbr": "IOWA",
+        "outcomeIds": [
+          "918a84c1-f1cd-11f1-a618-ab362c108947"
+        ]
+      },
+      {
+        "name": "Tennessee",
+        "abbr": "TENN",
+        "outcomeIds": [
+          "918a84c2-f1cd-11f1-a618-ab362c108947"
+        ]
+      }
+    ],
+    "outcomes": {
+      "918a84c1-f1cd-11f1-a618-ab362c108947": {
+        "name": "Iowa",
+        "abbr": "IOWA"
+      },
+      "918a84c2-f1cd-11f1-a618-ab362c108947": {
+        "name": "Tennessee",
+        "abbr": "TENN"
+      }
+    }
+  },
+  {
+    "id": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
+    "eventId": "401874297",
+    "label": "Boise State vs Texas",
+    "teams": [
+      {
+        "name": "Boise State",
+        "abbr": "BOIS",
+        "outcomeIds": [
+          "a5ec42f1-f1cd-11f1-afa2-c76bb6e63850"
+        ]
+      },
+      {
+        "name": "Texas",
+        "abbr": "TEX",
+        "outcomeIds": [
+          "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850"
+        ]
+      }
+    ],
+    "outcomes": {
+      "a5ec42f1-f1cd-11f1-afa2-c76bb6e63850": {
+        "name": "Boise State",
+        "abbr": "BOIS"
+      },
+      "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850": {
+        "name": "Texas",
+        "abbr": "TEX"
+      }
+    }
+  },
+  {
+    "id": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
+    "eventId": "401874298",
+    "label": "Texas Tech vs Miami",
+    "teams": [
+      {
+        "name": "Texas Tech",
+        "abbr": "TTU",
+        "outcomeIds": [
+          "c5be9fb1-f1cd-11f1-a618-ab362c108947"
+        ]
+      },
+      {
+        "name": "Miami",
+        "abbr": "MIA",
+        "outcomeIds": [
+          "c5be9fb2-f1cd-11f1-a618-ab362c108947"
+        ]
+      }
+    ],
+    "outcomes": {
+      "c5be9fb1-f1cd-11f1-a618-ab362c108947": {
+        "name": "Texas Tech",
+        "abbr": "TTU"
+      },
+      "c5be9fb2-f1cd-11f1-a618-ab362c108947": {
+        "name": "Miami",
+        "abbr": "MIA"
+      }
+    }
+  },
+  {
+    "id": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
+    "eventId": "401874407",
+    "label": "App State vs Middle Tennessee",
+    "teams": [
+      {
+        "name": "App State",
+        "abbr": "APP",
+        "outcomeIds": [
+          "e1730fc1-f1cd-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Middle Tennessee",
+        "abbr": "MTSU",
+        "outcomeIds": [
+          "e1730fc2-f1cd-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "e1730fc1-f1cd-11f1-b291-cf9a77883fca": {
+        "name": "App State",
+        "abbr": "APP"
+      },
+      "e1730fc2-f1cd-11f1-b291-cf9a77883fca": {
+        "name": "Middle Tennessee",
+        "abbr": "MTSU"
+      }
+    }
+  },
+  {
+    "id": "f6942650-f1cd-11f1-b291-cf9a77883fca",
+    "eventId": "401874408",
+    "label": "Western Michigan vs Texas State",
+    "teams": [
+      {
+        "name": "Western Michigan",
+        "abbr": "WMU",
+        "outcomeIds": [
+          "f6942651-f1cd-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Texas State",
+        "abbr": "TXST",
+        "outcomeIds": [
+          "f6942652-f1cd-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "f6942651-f1cd-11f1-b291-cf9a77883fca": {
+        "name": "Western Michigan",
+        "abbr": "WMU"
+      },
+      "f6942652-f1cd-11f1-b291-cf9a77883fca": {
+        "name": "Texas State",
+        "abbr": "TXST"
+      }
+    }
+  },
+  {
+    "id": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
+    "eventId": "401874409",
+    "label": "Delaware vs Miami (OH)",
+    "teams": [
+      {
+        "name": "Delaware",
+        "abbr": "DEL",
+        "outcomeIds": [
+          "1061fc11-f1ce-11f1-afa2-c76bb6e63850"
+        ]
+      },
+      {
+        "name": "Miami (OH)",
+        "abbr": "M-OH",
+        "outcomeIds": [
+          "1061fc12-f1ce-11f1-afa2-c76bb6e63850"
+        ]
+      }
+    ],
+    "outcomes": {
+      "1061fc11-f1ce-11f1-afa2-c76bb6e63850": {
+        "name": "Delaware",
+        "abbr": "DEL"
+      },
+      "1061fc12-f1ce-11f1-afa2-c76bb6e63850": {
+        "name": "Miami (OH)",
+        "abbr": "M-OH"
+      }
+    }
+  },
+  {
+    "id": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
+    "eventId": "401874410",
+    "label": "Toledo vs Georgia Southern",
+    "teams": [
+      {
+        "name": "Toledo",
+        "abbr": "TOL",
+        "outcomeIds": [
+          "23633fe1-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Georgia Southern",
+        "abbr": "GASO",
+        "outcomeIds": [
+          "23633fe2-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "23633fe1-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "Toledo",
+        "abbr": "TOL"
+      },
+      "23633fe2-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "Georgia Southern",
+        "abbr": "GASO"
+      }
+    }
+  },
+  {
+    "id": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
+    "eventId": "401874411",
+    "label": "Arizona State vs Washington",
+    "teams": [
+      {
+        "name": "Arizona State",
+        "abbr": "ASU",
+        "outcomeIds": [
+          "3c156c71-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Washington",
+        "abbr": "WASH",
+        "outcomeIds": [
+          "3c156c72-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "3c156c71-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "Arizona State",
+        "abbr": "ASU"
+      },
+      "3c156c72-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "Washington",
+        "abbr": "WASH"
+      }
+    }
+  },
+  {
+    "id": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
+    "eventId": "401874412",
+    "label": "Louisiana vs Jacksonville State",
+    "teams": [
+      {
+        "name": "Louisiana",
+        "abbr": "ULL",
+        "outcomeIds": [
+          "5de98ca1-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Jacksonville State",
+        "abbr": "JVST",
+        "outcomeIds": [
+          "5de98ca2-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "5de98ca1-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "Louisiana",
+        "abbr": "ULL"
+      },
+      "5de98ca2-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "Jacksonville State",
+        "abbr": "JVST"
+      }
+    }
+  },
+  {
+    "id": "711562e0-f1ce-11f1-b291-cf9a77883fca",
+    "eventId": "401874413",
+    "label": "UTSA vs Air Force",
+    "teams": [
+      {
+        "name": "UTSA",
+        "abbr": "UTSA",
+        "outcomeIds": [
+          "711562e1-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Air Force",
+        "abbr": "AF",
+        "outcomeIds": [
+          "711562e2-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "711562e1-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "UTSA",
+        "abbr": "UTSA"
+      },
+      "711562e2-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "Air Force",
+        "abbr": "AF"
+      }
+    }
+  },
+  {
+    "id": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
+    "eventId": "401915245",
+    "label": "Stanford vs Oregon State",
+    "teams": [
+      {
+        "name": "Stanford",
+        "abbr": "STAN",
+        "outcomeIds": [
+          "8c2862d1-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Oregon State",
+        "abbr": "ORST",
+        "outcomeIds": [
+          "8c2862d2-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "8c2862d1-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "Stanford",
+        "abbr": "STAN"
+      },
+      "8c2862d2-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "Oregon State",
+        "abbr": "ORST"
+      }
+    }
+  },
+  {
+    "id": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
+    "eventId": "401874414",
+    "label": "Liberty vs New Mexico",
+    "teams": [
+      {
+        "name": "Liberty",
+        "abbr": "LIB",
+        "outcomeIds": [
+          "a7deceb1-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "New Mexico",
+        "abbr": "UNM",
+        "outcomeIds": [
+          "a7deceb2-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "a7deceb1-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "Liberty",
+        "abbr": "LIB"
+      },
+      "a7deceb2-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "New Mexico",
+        "abbr": "UNM"
+      }
+    }
+  },
+  {
+    "id": "bd948420-f1ce-11f1-b291-cf9a77883fca",
+    "eventId": "401874415",
+    "label": "Wyoming vs Tulane",
+    "teams": [
+      {
+        "name": "Wyoming",
+        "abbr": "WYO",
+        "outcomeIds": [
+          "bd948421-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Tulane",
+        "abbr": "TULN",
+        "outcomeIds": [
+          "bd948422-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "bd948421-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "Wyoming",
+        "abbr": "WYO"
+      },
+      "bd948422-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "Tulane",
+        "abbr": "TULN"
+      }
+    }
+  },
+  {
+    "id": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
+    "eventId": "401874416",
+    "label": "San Diego State vs UNLV",
+    "teams": [
+      {
+        "name": "San Diego State",
+        "abbr": "SDSU",
+        "outcomeIds": [
+          "ce964e71-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "UNLV",
+        "abbr": "UNLV",
+        "outcomeIds": [
+          "ce964e72-f1ce-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "ce964e71-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "San Diego State",
+        "abbr": "SDSU"
+      },
+      "ce964e72-f1ce-11f1-b291-cf9a77883fca": {
+        "name": "UNLV",
+        "abbr": "UNLV"
+      }
+    }
+  },
+  {
+    "id": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
+    "eventId": "401874417",
+    "label": "Virginia vs Northwestern",
+    "teams": [
+      {
+        "name": "Virginia",
+        "abbr": "UVA",
+        "outcomeIds": [
+          "e15ad761-f1ce-11f1-afa2-c76bb6e63850"
+        ]
+      },
+      {
+        "name": "Northwestern",
+        "abbr": "NW",
+        "outcomeIds": [
+          "e15ad762-f1ce-11f1-afa2-c76bb6e63850"
+        ]
+      }
+    ],
+    "outcomes": {
+      "e15ad761-f1ce-11f1-afa2-c76bb6e63850": {
+        "name": "Virginia",
+        "abbr": "UVA"
+      },
+      "e15ad762-f1ce-11f1-afa2-c76bb6e63850": {
+        "name": "Northwestern",
+        "abbr": "NW"
+      }
+    }
+  },
+  {
+    "id": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
+    "eventId": "401874418",
+    "label": "James Madison vs Pittsburgh",
+    "teams": [
+      {
+        "name": "James Madison",
+        "abbr": "JMU",
+        "outcomeIds": [
+          "0901e741-f1cf-11f1-afa2-c76bb6e63850"
+        ]
+      },
+      {
+        "name": "Pittsburgh",
+        "abbr": "PITT",
+        "outcomeIds": [
+          "0901e742-f1cf-11f1-afa2-c76bb6e63850"
+        ]
+      }
+    ],
+    "outcomes": {
+      "0901e741-f1cf-11f1-afa2-c76bb6e63850": {
+        "name": "James Madison",
+        "abbr": "JMU"
+      },
+      "0901e742-f1cf-11f1-afa2-c76bb6e63850": {
+        "name": "Pittsburgh",
+        "abbr": "PITT"
+      }
+    }
+  },
+  {
+    "id": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
+    "eventId": "401874419",
+    "label": "Illinois vs North Carolina",
+    "teams": [
+      {
+        "name": "Illinois",
+        "abbr": "ILL",
+        "outcomeIds": [
+          "1b059131-f1cf-11f1-afa2-c76bb6e63850"
+        ]
+      },
+      {
+        "name": "North Carolina",
+        "abbr": "UNC",
+        "outcomeIds": [
+          "1b059132-f1cf-11f1-afa2-c76bb6e63850"
+        ]
+      }
+    ],
+    "outcomes": {
+      "1b059131-f1cf-11f1-afa2-c76bb6e63850": {
+        "name": "Illinois",
+        "abbr": "ILL"
+      },
+      "1b059132-f1cf-11f1-afa2-c76bb6e63850": {
+        "name": "North Carolina",
+        "abbr": "UNC"
+      }
+    }
+  },
+  {
+    "id": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
+    "eventId": "401874420",
+    "label": "Marshall vs Central Michigan",
+    "teams": [
+      {
+        "name": "Marshall",
+        "abbr": "MRSH",
+        "outcomeIds": [
+          "2fac95c1-f1cf-11f1-afa2-c76bb6e63850"
+        ]
+      },
+      {
+        "name": "Central Michigan",
+        "abbr": "CMU",
+        "outcomeIds": [
+          "2fac95c2-f1cf-11f1-afa2-c76bb6e63850"
+        ]
+      }
+    ],
+    "outcomes": {
+      "2fac95c1-f1cf-11f1-afa2-c76bb6e63850": {
+        "name": "Marshall",
+        "abbr": "MRSH"
+      },
+      "2fac95c2-f1cf-11f1-afa2-c76bb6e63850": {
+        "name": "Central Michigan",
+        "abbr": "CMU"
+      }
+    }
+  },
+  {
+    "id": "45228310-f1cf-11f1-a618-ab362c108947",
+    "eventId": "401874422",
+    "label": "Minnesota vs UCF",
+    "teams": [
+      {
+        "name": "Minnesota",
+        "abbr": "MINN",
+        "outcomeIds": [
+          "45228311-f1cf-11f1-a618-ab362c108947"
+        ]
+      },
+      {
+        "name": "UCF",
+        "abbr": "UCF",
+        "outcomeIds": [
+          "45228312-f1cf-11f1-a618-ab362c108947"
+        ]
+      }
+    ],
+    "outcomes": {
+      "45228311-f1cf-11f1-a618-ab362c108947": {
+        "name": "Minnesota",
+        "abbr": "MINN"
+      },
+      "45228312-f1cf-11f1-a618-ab362c108947": {
+        "name": "UCF",
+        "abbr": "UCF"
+      }
+    }
+  },
+  {
+    "id": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
+    "eventId": "401874423",
+    "label": "Army vs Virginia Tech",
+    "teams": [
+      {
+        "name": "Army",
+        "abbr": "ARMY",
+        "outcomeIds": [
+          "54ccfac1-f1cf-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Virginia Tech",
+        "abbr": "VT",
+        "outcomeIds": [
+          "54ccfac2-f1cf-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "54ccfac1-f1cf-11f1-b291-cf9a77883fca": {
+        "name": "Army",
+        "abbr": "ARMY"
+      },
+      "54ccfac2-f1cf-11f1-b291-cf9a77883fca": {
+        "name": "Virginia Tech",
+        "abbr": "VT"
+      }
+    }
+  },
+  {
+    "id": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
+    "eventId": "401915453",
+    "label": "Duke vs Arizona",
+    "teams": [
+      {
+        "name": "Duke",
+        "abbr": "DUKE",
+        "outcomeIds": [
+          "63f98fe1-f1cf-11f1-afa2-c76bb6e63850"
+        ]
+      },
+      {
+        "name": "Arizona",
+        "abbr": "ARIZ",
+        "outcomeIds": [
+          "63f98fe2-f1cf-11f1-afa2-c76bb6e63850"
+        ]
+      }
+    ],
+    "outcomes": {
+      "63f98fe1-f1cf-11f1-afa2-c76bb6e63850": {
+        "name": "Duke",
+        "abbr": "DUKE"
+      },
+      "63f98fe2-f1cf-11f1-afa2-c76bb6e63850": {
+        "name": "Arizona",
+        "abbr": "ARIZ"
+      }
+    }
+  },
+  {
+    "id": "761332d0-f1cf-11f1-a618-ab362c108947",
+    "eventId": "401874424",
+    "label": "East Carolina vs South Carolina",
+    "teams": [
+      {
+        "name": "East Carolina",
+        "abbr": "ECU",
+        "outcomeIds": [
+          "761332d1-f1cf-11f1-a618-ab362c108947"
+        ]
+      },
+      {
+        "name": "South Carolina",
+        "abbr": "SC",
+        "outcomeIds": [
+          "761332d2-f1cf-11f1-a618-ab362c108947"
+        ]
+      }
+    ],
+    "outcomes": {
+      "761332d1-f1cf-11f1-a618-ab362c108947": {
+        "name": "East Carolina",
+        "abbr": "ECU"
+      },
+      "761332d2-f1cf-11f1-a618-ab362c108947": {
+        "name": "South Carolina",
+        "abbr": "SC"
+      }
+    }
+  },
+  {
+    "id": "88dcebe0-f1cf-11f1-a618-ab362c108947",
+    "eventId": "401874425",
+    "label": "Oklahoma State vs Clemson",
+    "teams": [
+      {
+        "name": "Oklahoma State",
+        "abbr": "OKST",
+        "outcomeIds": [
+          "88dcebe1-f1cf-11f1-a618-ab362c108947"
+        ]
+      },
+      {
+        "name": "Clemson",
+        "abbr": "CLEM",
+        "outcomeIds": [
+          "88dcebe2-f1cf-11f1-a618-ab362c108947"
+        ]
+      }
+    ],
+    "outcomes": {
+      "88dcebe1-f1cf-11f1-a618-ab362c108947": {
+        "name": "Oklahoma State",
+        "abbr": "OKST"
+      },
+      "88dcebe2-f1cf-11f1-a618-ab362c108947": {
+        "name": "Clemson",
+        "abbr": "CLEM"
+      }
+    }
+  },
+  {
+    "id": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
+    "eventId": "401874426",
+    "label": "Houston vs Oregon",
+    "teams": [
+      {
+        "name": "Houston",
+        "abbr": "HOU",
+        "outcomeIds": [
+          "9d7c9d71-f1cf-11f1-afa2-c76bb6e63850"
+        ]
+      },
+      {
+        "name": "Oregon",
+        "abbr": "ORE",
+        "outcomeIds": [
+          "9d7c9d72-f1cf-11f1-afa2-c76bb6e63850"
+        ]
+      }
+    ],
+    "outcomes": {
+      "9d7c9d71-f1cf-11f1-afa2-c76bb6e63850": {
+        "name": "Houston",
+        "abbr": "HOU"
+      },
+      "9d7c9d72-f1cf-11f1-afa2-c76bb6e63850": {
+        "name": "Oregon",
+        "abbr": "ORE"
+      }
+    }
+  },
+  {
+    "id": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
+    "eventId": "401874427",
+    "label": "Louisville vs Auburn",
+    "teams": [
+      {
+        "name": "Louisville",
+        "abbr": "LOU",
+        "outcomeIds": [
+          "b3dff801-f1cf-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Auburn",
+        "abbr": "AUB",
+        "outcomeIds": [
+          "b3dff802-f1cf-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "b3dff801-f1cf-11f1-b291-cf9a77883fca": {
+        "name": "Louisville",
+        "abbr": "LOU"
+      },
+      "b3dff802-f1cf-11f1-b291-cf9a77883fca": {
+        "name": "Auburn",
+        "abbr": "AUB"
+      }
+    }
+  },
+  {
+    "id": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
+    "eventId": "401874428",
+    "label": "Penn State vs Kentucky",
+    "teams": [
+      {
+        "name": "Penn State",
+        "abbr": "PSU",
+        "outcomeIds": [
+          "c67a3ca1-f1cf-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Kentucky",
+        "abbr": "UK",
+        "outcomeIds": [
+          "c67a3ca2-f1cf-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "c67a3ca1-f1cf-11f1-b291-cf9a77883fca": {
+        "name": "Penn State",
+        "abbr": "PSU"
+      },
+      "c67a3ca2-f1cf-11f1-b291-cf9a77883fca": {
+        "name": "Kentucky",
+        "abbr": "UK"
+      }
+    }
+  },
+  {
+    "id": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
+    "eventId": "401874299",
+    "label": "TTU/MIA vs Utah",
+    "teams": [
+      {
+        "name": "TTU/MIA",
+        "abbr": "TTU/MIA",
+        "outcomeIds": [
+          "b2b2cd31-f1d0-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Utah",
+        "abbr": "UTAH",
+        "outcomeIds": [
+          "b2b2cd32-f1d0-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "b2b2cd31-f1d0-11f1-b291-cf9a77883fca": {
+        "name": "TTU/MIA",
+        "abbr": "TTU/MIA"
+      },
+      "b2b2cd32-f1d0-11f1-b291-cf9a77883fca": {
+        "name": "Utah",
+        "abbr": "UTAH"
+      }
+    }
+  },
+  {
+    "id": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
+    "eventId": "401874429",
+    "label": "Florida vs Nebraska",
+    "teams": [
+      {
+        "name": "Florida",
+        "abbr": "FLA",
+        "outcomeIds": [
+          "c641ab01-f1d0-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Nebraska",
+        "abbr": "NEB",
+        "outcomeIds": [
+          "c641ab02-f1d0-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "c641ab01-f1d0-11f1-b291-cf9a77883fca": {
+        "name": "Florida",
+        "abbr": "FLA"
+      },
+      "c641ab02-f1d0-11f1-b291-cf9a77883fca": {
+        "name": "Nebraska",
+        "abbr": "NEB"
+      }
+    }
+  },
+  {
+    "id": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
+    "eventId": "401874396",
+    "label": "SMU vs UCLA",
+    "teams": [
+      {
+        "name": "SMU",
+        "abbr": "SMU",
+        "outcomeIds": [
+          "d83ec541-f1d0-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "UCLA",
+        "abbr": "UCLA",
+        "outcomeIds": [
+          "d83ec542-f1d0-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "d83ec541-f1d0-11f1-b291-cf9a77883fca": {
+        "name": "SMU",
+        "abbr": "SMU"
+      },
+      "d83ec542-f1d0-11f1-b291-cf9a77883fca": {
+        "name": "UCLA",
+        "abbr": "UCLA"
+      }
+    }
+  },
+  {
+    "id": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+    "eventId": "401874430",
+    "label": "USC vs Ole Miss",
+    "teams": [
+      {
+        "name": "USC",
+        "abbr": "USC",
+        "outcomeIds": [
+          "ec512af1-f1d0-11f1-afa2-c76bb6e63850"
+        ]
+      },
+      {
+        "name": "Ole Miss",
+        "abbr": "MISS",
+        "outcomeIds": [
+          "ec512af2-f1d0-11f1-afa2-c76bb6e63850"
+        ]
+      }
+    ],
+    "outcomes": {
+      "ec512af1-f1d0-11f1-afa2-c76bb6e63850": {
+        "name": "USC",
+        "abbr": "USC"
+      },
+      "ec512af2-f1d0-11f1-afa2-c76bb6e63850": {
+        "name": "Ole Miss",
+        "abbr": "MISS"
+      }
+    }
+  },
+  {
+    "id": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+    "eventId": "401874431",
+    "label": "Baylor vs Missouri",
+    "teams": [
+      {
+        "name": "Baylor",
+        "abbr": "BAY",
+        "outcomeIds": [
+          "fcef5171-f1d0-11f1-afa2-c76bb6e63850"
+        ]
+      },
+      {
+        "name": "Missouri",
+        "abbr": "MIZ",
+        "outcomeIds": [
+          "fcef5172-f1d0-11f1-afa2-c76bb6e63850"
+        ]
+      }
+    ],
+    "outcomes": {
+      "fcef5171-f1d0-11f1-afa2-c76bb6e63850": {
+        "name": "Baylor",
+        "abbr": "BAY"
+      },
+      "fcef5172-f1d0-11f1-afa2-c76bb6e63850": {
+        "name": "Missouri",
+        "abbr": "MIZ"
+      }
+    }
+  },
+  {
+    "id": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+    "eventId": "401874320",
+    "label": "IOWA/TEN vs Notre Dame",
+    "teams": [
+      {
+        "name": "IOWA/TEN",
+        "abbr": "IOWA/TEN",
+        "outcomeIds": [
+          "35116f71-f1d1-11f1-afa2-c76bb6e63850"
+        ]
+      },
+      {
+        "name": "Notre Dame",
+        "abbr": "NOTRED",
+        "outcomeIds": [
+          "35116f72-f1d1-11f1-afa2-c76bb6e63850"
+        ]
+      }
+    ],
+    "outcomes": {
+      "35116f71-f1d1-11f1-afa2-c76bb6e63850": {
+        "name": "IOWA/TEN",
+        "abbr": "IOWA/TEN"
+      },
+      "35116f72-f1d1-11f1-afa2-c76bb6e63850": {
+        "name": "Notre Dame",
+        "abbr": "NOTRED"
+      }
+    }
+  },
+  {
     "id": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
     "eventId": "401874342",
     "label": "IND/BYU vs Georgia",
@@ -1453,6 +1205,254 @@
       "89c194a2-f1d1-11f1-b291-cf9a77883fca": {
         "name": "Georgia",
         "abbr": "UGA"
+      }
+    }
+  },
+  {
+    "id": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
+    "eventId": "401874321",
+    "label": "BOIS/TEX vs Wake Forest",
+    "teams": [
+      {
+        "name": "BOIS/TEX",
+        "abbr": "BOIS/TEX",
+        "outcomeIds": [
+          "ce032ed1-f1d1-11f1-912a-fb16f022341b"
+        ]
+      },
+      {
+        "name": "Wake Forest",
+        "abbr": "WAKEFO",
+        "outcomeIds": [
+          "ce032ed2-f1d1-11f1-912a-fb16f022341b"
+        ]
+      }
+    ],
+    "outcomes": {
+      "ce032ed1-f1d1-11f1-912a-fb16f022341b": {
+        "name": "BOIS/TEX",
+        "abbr": "BOIS/TEX"
+      },
+      "ce032ed2-f1d1-11f1-912a-fb16f022341b": {
+        "name": "Wake Forest",
+        "abbr": "WAKEFO"
+      }
+    }
+  },
+  {
+    "id": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
+    "eventId": "401874432",
+    "label": "Oklahoma vs Wisconsin",
+    "teams": [
+      {
+        "name": "Oklahoma",
+        "abbr": "OU",
+        "outcomeIds": [
+          "f06edea1-f1d2-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Wisconsin",
+        "abbr": "WIS",
+        "outcomeIds": [
+          "f06edea2-f1d2-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "f06edea1-f1d2-11f1-b291-cf9a77883fca": {
+        "name": "Oklahoma",
+        "abbr": "OU"
+      },
+      "f06edea2-f1d2-11f1-b291-cf9a77883fca": {
+        "name": "Wisconsin",
+        "abbr": "WIS"
+      }
+    }
+  },
+  {
+    "id": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+    "eventId": "401874433",
+    "label": "Memphis vs Louisiana Tech",
+    "teams": [
+      {
+        "name": "Memphis",
+        "abbr": "MEM",
+        "outcomeIds": [
+          "fda4faf1-f1d2-11f1-a618-ab362c108947"
+        ]
+      },
+      {
+        "name": "Louisiana Tech",
+        "abbr": "LT",
+        "outcomeIds": [
+          "fda4faf2-f1d2-11f1-a618-ab362c108947"
+        ]
+      }
+    ],
+    "outcomes": {
+      "fda4faf1-f1d2-11f1-a618-ab362c108947": {
+        "name": "Memphis",
+        "abbr": "MEM"
+      },
+      "fda4faf2-f1d2-11f1-a618-ab362c108947": {
+        "name": "Louisiana Tech",
+        "abbr": "LT"
+      }
+    }
+  },
+  {
+    "id": "0e3788b0-f1d3-11f1-a618-ab362c108947",
+    "eventId": "401923399",
+    "label": "Ohio vs North Dakota State",
+    "teams": [
+      {
+        "name": "Ohio",
+        "abbr": "OHIO",
+        "outcomeIds": [
+          "0e3788b1-f1d3-11f1-a618-ab362c108947"
+        ]
+      },
+      {
+        "name": "North Dakota State",
+        "abbr": "NDSU",
+        "outcomeIds": [
+          "0e3788b2-f1d3-11f1-a618-ab362c108947"
+        ]
+      }
+    ],
+    "outcomes": {
+      "0e3788b1-f1d3-11f1-a618-ab362c108947": {
+        "name": "Ohio",
+        "abbr": "OHIO"
+      },
+      "0e3788b2-f1d3-11f1-a618-ab362c108947": {
+        "name": "North Dakota State",
+        "abbr": "NDSU"
+      }
+    }
+  },
+  {
+    "id": "2390c640-f1d3-11f1-b291-cf9a77883fca",
+    "eventId": "401874395",
+    "label": "Iowa State vs LSU",
+    "teams": [
+      {
+        "name": "Iowa State",
+        "abbr": "ISU",
+        "outcomeIds": [
+          "2390c641-f1d3-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "LSU",
+        "abbr": "LSU",
+        "outcomeIds": [
+          "2390c642-f1d3-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "2390c641-f1d3-11f1-b291-cf9a77883fca": {
+        "name": "Iowa State",
+        "abbr": "ISU"
+      },
+      "2390c642-f1d3-11f1-b291-cf9a77883fca": {
+        "name": "LSU",
+        "abbr": "LSU"
+      }
+    }
+  },
+  {
+    "id": "993e33a0-f1d3-11f1-b291-cf9a77883fca",
+    "eventId": "401874300",
+    "label": "Rose Bowl Winner vs Peach Bowl Winner",
+    "teams": [
+      {
+        "name": "Rose Bowl Winner",
+        "abbr": "ROSE",
+        "outcomeIds": [
+          "993e33a1-f1d3-11f1-b291-cf9a77883fca"
+        ]
+      },
+      {
+        "name": "Peach Bowl Winner",
+        "abbr": "PEACH",
+        "outcomeIds": [
+          "993e33a2-f1d3-11f1-b291-cf9a77883fca"
+        ]
+      }
+    ],
+    "outcomes": {
+      "993e33a1-f1d3-11f1-b291-cf9a77883fca": {
+        "name": "Rose Bowl Winner",
+        "abbr": "ROSE"
+      },
+      "993e33a2-f1d3-11f1-b291-cf9a77883fca": {
+        "name": "Peach Bowl Winner",
+        "abbr": "PEACH"
+      }
+    }
+  },
+  {
+    "id": "dd74f860-f1d3-11f1-a618-ab362c108947",
+    "eventId": "401874301",
+    "label": "Cotton Bowl Classic Winner vs Fiesta Bowl Winner",
+    "teams": [
+      {
+        "name": "Cotton Bowl Classic Winner",
+        "abbr": "COTTON",
+        "outcomeIds": [
+          "dd74f861-f1d3-11f1-a618-ab362c108947"
+        ]
+      },
+      {
+        "name": "Fiesta Bowl Winner",
+        "abbr": "FIESTA",
+        "outcomeIds": [
+          "dd74f862-f1d3-11f1-a618-ab362c108947"
+        ]
+      }
+    ],
+    "outcomes": {
+      "dd74f861-f1d3-11f1-a618-ab362c108947": {
+        "name": "Cotton Bowl Classic Winner",
+        "abbr": "COTTON"
+      },
+      "dd74f862-f1d3-11f1-a618-ab362c108947": {
+        "name": "Fiesta Bowl Winner",
+        "abbr": "FIESTA"
+      }
+    }
+  },
+  {
+    "id": "277202a0-f1d4-11f1-a618-ab362c108947",
+    "eventId": "401874322",
+    "label": "Sugar Bowl Winner vs Orange Bowl Winner",
+    "teams": [
+      {
+        "name": "Sugar Bowl Winner",
+        "abbr": "SUGAR",
+        "outcomeIds": [
+          "277202a1-f1d4-11f1-a618-ab362c108947"
+        ]
+      },
+      {
+        "name": "Orange Bowl Winner",
+        "abbr": "ORANGE",
+        "outcomeIds": [
+          "277202a2-f1d4-11f1-a618-ab362c108947"
+        ]
+      }
+    ],
+    "outcomes": {
+      "277202a1-f1d4-11f1-a618-ab362c108947": {
+        "name": "Sugar Bowl Winner",
+        "abbr": "SUGAR"
+      },
+      "277202a2-f1d4-11f1-a618-ab362c108947": {
+        "name": "Orange Bowl Winner",
+        "abbr": "ORANGE"
       }
     }
   }
