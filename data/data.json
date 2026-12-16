@@ -2,7 +2,7 @@
   "groupName": "SBFFC COLLEGE BOWL PICK EM' 2026-27",
   "groupId": "c297afa5-b775-4fe3-b9dd-e10f172e84bb",
   "challengeId": 291,
-  "updatedAt": "2026-12-16T13:54:59Z",
+  "updatedAt": "2026-12-16T21:35:01Z",
   "games": [
     {
       "id": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
@@ -1595,7 +1595,7 @@
     },
     {
       "id": "041f6b60-f59b-11f1-8492-3d4f75a4a4fc",
-      "entryName": "Kev Pet ",
+      "entryName": "Kevin P",
       "participant": "ESPNFAN4601275564",
       "score": 80,
       "rank": 6,
@@ -3040,6 +3040,16 @@
       "id": "76f47fa0-f644-11f1-acaf-950e94d2f80e",
       "entryName": "Thomas' 1st Entry",
       "participant": "ESPNfan5430675502",
+      "score": 0,
+      "rank": 64,
+      "wins": 0,
+      "losses": 0,
+      "picks": {}
+    },
+    {
+      "id": "7c836030-f95f-11f1-acaf-950e94d2f80e",
+      "entryName": "James' 1st Entry",
+      "participant": "James56790",
       "score": 0,
       "rank": 64,
       "wins": 0,
