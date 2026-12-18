@@ -1,12 +1,11 @@
-Bowl Mania Picks - team summary subheaders
+Bowl Mania win/loss color update
 
-Replace these two files in the root of your GitHub repository:
-- app.js
-- styles.css
+Replace app.js and styles.css in the root of your bowl-mania-picks GitHub repository with these two files.
 
-The game header will now have two additional rows. Each row shows one team's abbreviation, the number of entries currently picking that team, and the average confidence points among those picks.
+Colors match the existing NFL pigskin-pickem site:
+- Correct pick: #32c98d
+- Incorrect pick: #fc6799
 
-Example: UNT (27), 18.5
-         BUFF (17), 5.7
+The app uses ESPN's per-pick result value. CORRECT picks receive the win color, INCORRECT picks receive the loss color, and UNDECIDED or missing results remain uncolored.
 
-Counts and averages are recalculated from the latest data/data.json whenever the page loads. The summaries include all entries, not only entries matching the search box.
+The team summary rows, game order, sorting, search, and sticky participant column are preserved.

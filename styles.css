@@ -41,6 +41,9 @@ tbody tr:nth-child(even) td { background: #fafafa; }
 tbody tr:hover td { background: #f4f0e7; }
 tbody td { color: #333; font-variant-numeric: tabular-nums; }
 td.pick-cell { font-weight: 700; font-size: 12px; }
+td.pick-cell.correct { background-color: #32c98d; color: #171717; }
+td.pick-cell.incorrect { background-color: #fc6799; color: #171717; }
+td.pick-cell.correct .confidence, td.pick-cell.incorrect .confidence { color: rgba(23,23,23,.72); }
 td.pick-cell .confidence { color: #777; font-size: 10px; font-weight: 400; margin-left: 3px; }
 td.pick-cell.missing { color: #c5c5c5; font-weight: 400; }
 td.score-cell { font-weight: 700; }
