@@ -144,7 +144,7 @@
           if (pick.result === 'CORRECT') td.classList.add('correct');
           else if (pick.result === 'INCORRECT') td.classList.add('incorrect');
           td.title = `${pick.name} · ${pick.confidence ?? 'No'} confidence points${pick.result ? ` · ${pick.result}` : ''}`;
-          td.innerHTML = `${escapeHtml(pick.abbr)}<span class="confidence">(${escapeHtml(pick.confidence ?? '—')})</span>`;
+          td.textContent = `${pick.abbr} | ${pick.confidence ?? '—'}`;
         }
         tr.appendChild(td);
       });

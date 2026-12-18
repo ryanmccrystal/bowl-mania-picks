@@ -1,11 +1,7 @@
-Bowl Mania win/loss color update
+Bowl Mania pick display update
 
-Replace app.js and styles.css in the root of your bowl-mania-picks GitHub repository with these two files.
+Replace these two files in the repository root:
+- app.js
+- styles.css
 
-Colors match the existing NFL pigskin-pickem site:
-- Correct pick: #32c98d
-- Incorrect pick: #fc6799
-
-The app uses ESPN's per-pick result value. CORRECT picks receive the win color, INCORRECT picks receive the loss color, and UNDECIDED or missing results remain uncolored.
-
-The team summary rows, game order, sorting, search, and sticky participant column are preserved.
+Pick display now uses one consistent font size and weight, formatted as TEAM | CONFIDENCE (for example, BAMA | 46). Existing win/loss colors and other site features are preserved.
