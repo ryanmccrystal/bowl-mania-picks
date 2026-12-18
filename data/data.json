@@ -2,7 +2,7 @@
   "groupName": "SBFFC COLLEGE BOWL PICK EM' 2026-27",
   "groupId": "c297afa5-b775-4fe3-b9dd-e10f172e84bb",
   "challengeId": 291,
-  "updatedAt": "2026-12-18T11:00:03Z",
+  "updatedAt": "2026-12-18T16:44:05Z",
   "games": [
     {
       "id": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
@@ -1486,6 +1486,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 47,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 10,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1512,6 +1517,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 45,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 2,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1538,6 +1548,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 45,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 15,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1564,6 +1579,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 41,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 1,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1590,6 +1610,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 41,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 12,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1616,6 +1641,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 44,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 18,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1637,6 +1667,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 36,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 18,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1663,6 +1698,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 31,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 17,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1689,6 +1729,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 40,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 5,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1715,6 +1760,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 31,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 1,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1736,6 +1786,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 32,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 12,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1762,6 +1817,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 30,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 7,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1788,6 +1848,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 32,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 13,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1814,6 +1879,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 43,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 3,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1840,6 +1910,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 31,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 11,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1866,6 +1941,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 39,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 4,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1892,6 +1972,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 42,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 24,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1918,6 +2003,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 37,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 6,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1944,6 +2034,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 20,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 3,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1970,6 +2065,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 33,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 13,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1996,6 +2096,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 43,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 10,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2022,6 +2127,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 46,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 30,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2048,6 +2158,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 43,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 1,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2069,6 +2184,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 31,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 2,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2095,6 +2215,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 46,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 30,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2121,6 +2246,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 30,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 4,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2142,6 +2272,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 37,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 11,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2168,6 +2303,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 41,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 11,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2194,6 +2334,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 43,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 17,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2220,6 +2365,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 43,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 25,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2246,6 +2396,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 42,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 8,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2272,6 +2427,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 41,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 5,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2293,6 +2453,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 47,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 3,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2319,6 +2484,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 47,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 19,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2345,6 +2515,11 @@
           "outcomeId": "0523fbb2-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 1,
           "result": "INCORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 2,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2371,6 +2546,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 46,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 12,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2397,6 +2577,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 38,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 6,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2423,6 +2608,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 46,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 25,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2449,6 +2639,11 @@
           "outcomeId": "0523fbb2-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 43,
           "result": "INCORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 6,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2475,6 +2670,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 30,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 21,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2496,6 +2696,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 43,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 11,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2522,6 +2727,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 40,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 4,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2543,6 +2753,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 34,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 3,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2564,6 +2779,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 40,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 35,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2590,6 +2810,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 39,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 14,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2616,6 +2841,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 38,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 7,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2637,6 +2867,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 30,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 13,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2663,6 +2898,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 30,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 1,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2689,6 +2929,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 34,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 16,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2715,6 +2960,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 34,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 16,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2741,6 +2991,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 33,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 13,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2767,6 +3022,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 22,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 17,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2793,6 +3053,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 18,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 6,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2819,6 +3084,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 13,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 4,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2840,6 +3110,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 20,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 7,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2866,6 +3141,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 10,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 5,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2887,6 +3167,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 11,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 23,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2908,13 +3193,18 @@
           "outcomeId": "0523fbb2-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 2,
           "result": "INCORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 5,
+          "result": "UNDECIDED"
         }
       }
     },
     {
       "id": "9804cab0-f630-11f1-8492-3d4f75a4a4fc",
       "entryName": "AM Lanorris please stay",
-      "participant": "",
+      "participant": "Nomo Bentley",
       "score": 7,
       "rank": 59,
       "wins": 2,
@@ -2934,6 +3224,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 5,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 6,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2955,6 +3250,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 4,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 5,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2981,6 +3281,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 5,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 4,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3007,6 +3312,11 @@
           "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 3,
           "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 4,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3033,6 +3343,11 @@
           "outcomeId": "0523fbb2-f1cd-11f1-b291-cf9a77883fca",
           "confidence": 2,
           "result": "INCORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 3,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3054,7 +3369,13 @@
       "rank": 64,
       "wins": 0,
       "losses": 0,
-      "picks": {}
+      "picks": {
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 13,
+          "result": "UNDECIDED"
+        }
+      }
     },
     {
       "id": "2bebe6e0-f8b7-11f1-acaf-950e94d2f80e",
@@ -3084,7 +3405,13 @@
       "rank": 64,
       "wins": 0,
       "losses": 0,
-      "picks": {}
+      "picks": {
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 47,
+          "result": "UNDECIDED"
+        }
+      }
     }
   ],
   "source": "ESPN Group Picks API"
