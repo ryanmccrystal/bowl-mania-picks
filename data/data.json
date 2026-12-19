@@ -2,7 +2,7 @@
   "groupName": "SBFFC COLLEGE BOWL PICK EM' 2026-27",
   "groupId": "c297afa5-b775-4fe3-b9dd-e10f172e84bb",
   "challengeId": 291,
-  "updatedAt": "2026-12-19T13:42:21Z",
+  "updatedAt": "2026-12-19T16:45:15Z",
   "games": [
     {
       "id": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
@@ -4032,36 +4032,6 @@
           "result": "INCORRECT"
         }
       }
-    },
-    {
-      "id": "76f47fa0-f644-11f1-acaf-950e94d2f80e",
-      "entryName": "Thomas' 1st Entry",
-      "participant": "ESPNfan5430675502",
-      "score": 0,
-      "rank": 66,
-      "wins": 0,
-      "losses": 0,
-      "picks": {}
-    },
-    {
-      "id": "2bebe6e0-f8b7-11f1-acaf-950e94d2f80e",
-      "entryName": "colo pete's 2nd Entry",
-      "participant": "colo pete",
-      "score": 0,
-      "rank": 66,
-      "wins": 0,
-      "losses": 0,
-      "picks": {}
-    },
-    {
-      "id": "33af70e0-f623-11f1-8492-3d4f75a4a4fc",
-      "entryName": "ChampsLikeUs",
-      "participant": "RTMUSA",
-      "score": 0,
-      "rank": 66,
-      "wins": 0,
-      "losses": 0,
-      "picks": {}
     }
   ],
   "source": "ESPN Group Picks API"
