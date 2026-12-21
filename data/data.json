@@ -2,7 +2,7 @@
   "groupName": "SBFFC COLLEGE BOWL PICK EM' 2026-27",
   "groupId": "c297afa5-b775-4fe3-b9dd-e10f172e84bb",
   "challengeId": 291,
-  "updatedAt": "2026-12-21T01:55:29Z",
+  "updatedAt": "2026-12-21T08:37:35Z",
   "games": [
     {
       "id": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
@@ -5007,6 +5007,16 @@
           "result": "CORRECT"
         }
       }
+    },
+    {
+      "id": "ef9d4d90-fce5-11f1-acaf-950e94d2f80e",
+      "entryName": "Andrew's 1st Entry",
+      "participant": "bern96",
+      "score": 0,
+      "rank": 66,
+      "wins": 0,
+      "losses": 0,
+      "picks": {}
     }
   ],
   "source": "ESPN Group Picks API"
