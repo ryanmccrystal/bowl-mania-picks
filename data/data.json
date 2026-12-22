@@ -2,7 +2,7 @@
   "groupName": "SBFFC COLLEGE BOWL PICK EM' 2026-27",
   "groupId": "c297afa5-b775-4fe3-b9dd-e10f172e84bb",
   "challengeId": 291,
-  "updatedAt": "2026-12-22T07:51:05Z",
+  "updatedAt": "2026-12-22T15:39:59Z",
   "games": [
     {
       "id": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
@@ -4958,77 +4958,11 @@
       }
     },
     {
-      "id": "716850d0-f0fd-11f1-99de-d178352548a0",
-      "entryName": "What does the C stand for",
-      "participant": "harwoodfantasysports",
-      "score": 167,
-      "rank": 54,
-      "wins": 5,
-      "losses": 6,
-      "picks": {
-        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
-          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
-          "confidence": 31,
-          "result": "INCORRECT"
-        },
-        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
-          "confidence": 45,
-          "result": "CORRECT"
-        },
-        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "0523fbb2-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 43,
-          "result": "INCORRECT"
-        },
-        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 6,
-          "result": "CORRECT"
-        },
-        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "4b3db141-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 1,
-          "result": "INCORRECT"
-        },
-        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 24,
-          "result": "INCORRECT"
-        },
-        "918a84c0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 7,
-          "result": "INCORRECT"
-        },
-        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 46,
-          "result": "CORRECT"
-        },
-        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 34,
-          "result": "CORRECT"
-        },
-        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 36,
-          "result": "CORRECT"
-        },
-        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "f6942651-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 20,
-          "result": "INCORRECT"
-        }
-      }
-    },
-    {
       "id": "7c836030-f95f-11f1-acaf-950e94d2f80e",
       "entryName": "James' 1st Entry",
       "participant": "James56790",
       "score": 143,
-      "rank": 56,
+      "rank": 55,
       "wins": 5,
       "losses": 3,
       "picks": {
@@ -5079,7 +5013,7 @@
       "entryName": "Candace Dickert",
       "participant": "Carl's Stew",
       "score": 142,
-      "rank": 57,
+      "rank": 56,
       "wins": 9,
       "losses": 2,
       "picks": {
@@ -5145,7 +5079,7 @@
       "entryName": "Travis Wunschel",
       "participant": "twunschel5",
       "score": 135,
-      "rank": 58,
+      "rank": 57,
       "wins": 4,
       "losses": 7,
       "picks": {
@@ -5211,7 +5145,7 @@
       "entryName": "3 Amigos",
       "participant": "ESPNFAN13228207",
       "score": 128,
-      "rank": 59,
+      "rank": 58,
       "wins": 5,
       "losses": 6,
       "picks": {
@@ -5277,7 +5211,7 @@
       "entryName": "Vols to the Wall",
       "participant": "TyHeller",
       "score": 98,
-      "rank": 60,
+      "rank": 59,
       "wins": 5,
       "losses": 6,
       "picks": {
@@ -5343,7 +5277,7 @@
       "entryName": "Only need 1 entry to win",
       "participant": "espnfan12919522",
       "score": 88,
-      "rank": 61,
+      "rank": 60,
       "wins": 6,
       "losses": 4,
       "picks": {
@@ -5404,7 +5338,7 @@
       "entryName": "AM Lanorris please stay",
       "participant": "Nomo Bentley",
       "score": 83,
-      "rank": 62,
+      "rank": 61,
       "wins": 8,
       "losses": 3,
       "picks": {
@@ -5470,7 +5404,7 @@
       "entryName": "Chuckles The Clown",
       "participant": "ESPNFAN9097599532",
       "score": 75,
-      "rank": 63,
+      "rank": 62,
       "wins": 7,
       "losses": 4,
       "picks": {
@@ -5536,7 +5470,7 @@
       "entryName": "Norman's 1st Entry",
       "participant": "espn68463564",
       "score": 33,
-      "rank": 64,
+      "rank": 63,
       "wins": 6,
       "losses": 5,
       "picks": {
