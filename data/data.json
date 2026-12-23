@@ -2,7 +2,7 @@
   "groupName": "SBFFC COLLEGE BOWL PICK EM' 2026-27",
   "groupId": "c297afa5-b775-4fe3-b9dd-e10f172e84bb",
   "challengeId": 291,
-  "updatedAt": "2026-12-23T16:24:21Z",
+  "updatedAt": "2026-12-23T21:28:11Z",
   "games": [
     {
       "id": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
@@ -1526,6 +1526,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 39,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 9,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1602,6 +1607,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 45,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 2,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1683,6 +1693,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 25,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 2,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1764,6 +1779,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 33,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 26,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1845,6 +1865,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 32,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 24,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -1926,6 +1951,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 44,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 34,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2007,6 +2037,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 38,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 9,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2088,82 +2123,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 38,
           "result": "CORRECT"
-        }
-      }
-    },
-    {
-      "id": "af6968a0-f8a1-11f1-88a2-cbc4561fead0",
-      "entryName": "METAL FACE DOOM",
-      "participant": "Metal Face Doom",
-      "score": 348,
-      "rank": 9,
-      "wins": 11,
-      "losses": 2,
-      "picks": {
-        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "d4d9ec31-f1cc-11f1-afa2-c76bb6e63850",
-          "confidence": 2,
-          "result": "INCORRECT"
         },
-        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 47,
-          "result": "CORRECT"
-        },
-        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 3,
-          "result": "CORRECT"
-        },
-        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 46,
-          "result": "CORRECT"
-        },
-        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "677b9ca1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 4,
-          "result": "CORRECT"
-        },
-        "918a84c0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 5,
-          "result": "INCORRECT"
-        },
-        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 45,
-          "result": "CORRECT"
-        },
-        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 44,
-          "result": "CORRECT"
-        },
-        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 36,
-          "result": "CORRECT"
-        },
-        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 43,
-          "result": "CORRECT"
-        },
-        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1061fc12-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 6,
-          "result": "CORRECT"
-        },
-        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 32,
-          "result": "CORRECT"
-        },
-        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 42,
-          "result": "CORRECT"
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 28,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2172,7 +2136,7 @@
       "entryName": "Michigan Man",
       "participant": "Keith TeWinkel-24",
       "score": 347,
-      "rank": 10,
+      "rank": 9,
       "wins": 11,
       "losses": 3,
       "picks": {
@@ -2245,6 +2209,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 37,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 30,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2253,7 +2222,7 @@
       "entryName": "Go Gators!",
       "participant": "butterman75",
       "score": 345,
-      "rank": 11,
+      "rank": 10,
       "wins": 9,
       "losses": 5,
       "picks": {
@@ -2326,6 +2295,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 41,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 35,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2334,7 +2308,7 @@
       "entryName": "Motha Facka Entry One!",
       "participant": "harwoodfantasysports",
       "score": 341,
-      "rank": 12,
+      "rank": 11,
       "wins": 9,
       "losses": 5,
       "picks": {
@@ -2407,6 +2381,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 37,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 31,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2415,7 +2394,7 @@
       "entryName": "Fire Helton!",
       "participant": "harwoodfantasysports",
       "score": 340,
-      "rank": 13,
+      "rank": 12,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -2488,6 +2467,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 37,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 40,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2496,7 +2480,7 @@
       "entryName": "jeremy the beast conf",
       "participant": "Jeremyy Barton",
       "score": 333,
-      "rank": 14,
+      "rank": 13,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -2569,6 +2553,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 41,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 8,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2577,7 +2566,7 @@
       "entryName": "josh's 1st Entry",
       "participant": "joshclift",
       "score": 332,
-      "rank": 15,
+      "rank": 14,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -2650,6 +2639,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 32,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 1,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2658,7 +2652,7 @@
       "entryName": "JOHN ROBERTS 1",
       "participant": "Drew Roberts",
       "score": 331,
-      "rank": 16,
+      "rank": 15,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -2731,6 +2725,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 36,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 19,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2739,7 +2738,7 @@
       "entryName": "Roy's 2nd Entry",
       "participant": "ESPNFAN8109862832",
       "score": 327,
-      "rank": 17,
+      "rank": 16,
       "wins": 11,
       "losses": 2,
       "picks": {
@@ -2807,6 +2806,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 44,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 9,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2815,7 +2819,7 @@
       "entryName": "CFB Sucks But Imma Degen",
       "participant": "D Carps",
       "score": 324,
-      "rank": 18,
+      "rank": 17,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -2888,6 +2892,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 34,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 19,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2896,7 +2905,7 @@
       "entryName": "Russell's 2nd Entry",
       "participant": "calcalkid",
       "score": 324,
-      "rank": 18,
+      "rank": 17,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -2969,6 +2978,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 29,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 13,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -2977,7 +2991,7 @@
       "entryName": "4th and Grinches 2",
       "participant": "Damico Jones",
       "score": 321,
-      "rank": 20,
+      "rank": 19,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -3050,6 +3064,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 29,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 27,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3058,7 +3077,7 @@
       "entryName": "Midnight Train to Georgia",
       "participant": "espnfan54356413",
       "score": 320,
-      "rank": 21,
+      "rank": 20,
       "wins": 9,
       "losses": 5,
       "picks": {
@@ -3131,6 +3150,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 40,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 24,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3139,7 +3163,7 @@
       "entryName": "Kyle Colombo\u2019s Picks",
       "participant": "kmcolombo16",
       "score": 319,
-      "rank": 22,
+      "rank": 21,
       "wins": 9,
       "losses": 4,
       "picks": {
@@ -3207,6 +3231,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 37,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 34,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3215,7 +3244,7 @@
       "entryName": "Ds0589",
       "participant": "Ds0589",
       "score": 318,
-      "rank": 23,
+      "rank": 22,
       "wins": 11,
       "losses": 3,
       "picks": {
@@ -3288,6 +3317,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 37,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 24,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3296,7 +3330,7 @@
       "entryName": "3 Amigos",
       "participant": "ESPNFAN13228207",
       "score": 317,
-      "rank": 24,
+      "rank": 23,
       "wins": 11,
       "losses": 3,
       "picks": {
@@ -3369,6 +3403,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 43,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 8,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3377,7 +3416,7 @@
       "entryName": "Desert Sunset",
       "participant": "mab1888",
       "score": 316,
-      "rank": 25,
+      "rank": 24,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -3450,6 +3489,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 38,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 35,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3458,7 +3502,7 @@
       "entryName": "Clifford's 1st Entry",
       "participant": "GbDenney",
       "score": 310,
-      "rank": 26,
+      "rank": 25,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -3531,6 +3575,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 28,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 13,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3539,7 +3588,7 @@
       "entryName": "Roy's 1st Entry",
       "participant": "ESPNFAN8109862832",
       "score": 308,
-      "rank": 27,
+      "rank": 26,
       "wins": 9,
       "losses": 4,
       "picks": {
@@ -3607,6 +3656,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 41,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 35,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3615,7 +3669,7 @@
       "entryName": "Mike's 1st Entry",
       "participant": "Mister Ach",
       "score": 304,
-      "rank": 28,
+      "rank": 27,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -3688,6 +3742,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 39,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 19,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3696,7 +3755,7 @@
       "entryName": "Emily's 1st Entry",
       "participant": "I'm Rick James Biotch",
       "score": 303,
-      "rank": 29,
+      "rank": 28,
       "wins": 9,
       "losses": 5,
       "picks": {
@@ -3769,6 +3828,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 46,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 9,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3777,7 +3841,7 @@
       "entryName": "Who Dey",
       "participant": "ESPNfan93700729",
       "score": 295,
-      "rank": 30,
+      "rank": 29,
       "wins": 9,
       "losses": 5,
       "picks": {
@@ -3850,6 +3914,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 33,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 9,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3858,7 +3927,7 @@
       "entryName": "brandon's 1st Entry",
       "participant": "bqrosen",
       "score": 292,
-      "rank": 31,
+      "rank": 30,
       "wins": 10,
       "losses": 3,
       "picks": {
@@ -3926,6 +3995,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 26,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 14,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -3934,7 +4008,7 @@
       "entryName": "NH Shamrocks",
       "participant": "LTRAIN56",
       "score": 289,
-      "rank": 32,
+      "rank": 31,
       "wins": 11,
       "losses": 3,
       "picks": {
@@ -4007,6 +4081,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 32,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 17,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -4015,7 +4094,7 @@
       "entryName": "JWR720",
       "participant": "jwr72077",
       "score": 287,
-      "rank": 33,
+      "rank": 32,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -4088,6 +4167,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 38,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 16,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -4096,7 +4180,7 @@
       "entryName": "He Hate Me",
       "participant": "shannonfrazier",
       "score": 282,
-      "rank": 34,
+      "rank": 33,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -4169,6 +4253,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 46,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 15,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -4177,7 +4266,7 @@
       "entryName": "Scott Graham ",
       "participant": "espnfan9736885186",
       "score": 277,
-      "rank": 35,
+      "rank": 34,
       "wins": 9,
       "losses": 5,
       "picks": {
@@ -4250,6 +4339,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 27,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 15,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -4258,7 +4352,7 @@
       "entryName": "Joe P",
       "participant": "curb Johnson",
       "score": 275,
-      "rank": 36,
+      "rank": 35,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -4331,6 +4425,11 @@
           "outcomeId": "3c156c71-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 29,
           "result": "INCORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 10,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -4339,7 +4438,7 @@
       "entryName": "Gerald's 3rd Entry",
       "participant": "gherman8",
       "score": 274,
-      "rank": 37,
+      "rank": 36,
       "wins": 9,
       "losses": 5,
       "picks": {
@@ -4412,6 +4511,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 36,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 27,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -4420,7 +4524,7 @@
       "entryName": "4th and Grinches",
       "participant": "Damico Jones",
       "score": 271,
-      "rank": 38,
+      "rank": 37,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -4493,6 +4597,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 24,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 28,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -4501,7 +4610,7 @@
       "entryName": "Joshua's 1st Entry",
       "participant": "hcseagle24",
       "score": 267,
-      "rank": 39,
+      "rank": 38,
       "wins": 8,
       "losses": 6,
       "picks": {
@@ -4574,6 +4683,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 7,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 39,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -4582,7 +4696,7 @@
       "entryName": "Andy's 3rd Entry",
       "participant": "Janners05e",
       "score": 267,
-      "rank": 39,
+      "rank": 38,
       "wins": 10,
       "losses": 3,
       "picks": {
@@ -4650,6 +4764,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 17,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 22,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -4658,7 +4777,7 @@
       "entryName": "RayzyoGameUp",
       "participant": "Calvin Ray",
       "score": 266,
-      "rank": 41,
+      "rank": 40,
       "wins": 9,
       "losses": 5,
       "picks": {
@@ -4731,6 +4850,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 15,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 22,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -4739,7 +4863,7 @@
       "entryName": "Tyler Baker",
       "participant": "TBak3r11",
       "score": 263,
-      "rank": 42,
+      "rank": 41,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -4812,6 +4936,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 36,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 20,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -4820,7 +4949,7 @@
       "entryName": "Arosen19",
       "participant": "ESPNFAN49933325",
       "score": 262,
-      "rank": 43,
+      "rank": 42,
       "wins": 11,
       "losses": 3,
       "picks": {
@@ -4893,6 +5022,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 13,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 31,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -4901,7 +5035,7 @@
       "entryName": "Krypton",
       "participant": "Jake23173",
       "score": 262,
-      "rank": 43,
+      "rank": 42,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -4974,6 +5108,11 @@
           "outcomeId": "3c156c71-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 4,
           "result": "INCORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 33,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -4982,7 +5121,7 @@
       "entryName": "Andy's 1st Entry",
       "participant": "Janners05e",
       "score": 261,
-      "rank": 45,
+      "rank": 44,
       "wins": 9,
       "losses": 5,
       "picks": {
@@ -5055,6 +5194,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 40,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 25,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -5063,7 +5207,7 @@
       "entryName": "DoublePlayPetes ",
       "participant": "colo pete",
       "score": 258,
-      "rank": 46,
+      "rank": 45,
       "wins": 10,
       "losses": 3,
       "picks": {
@@ -5131,6 +5275,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 21,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 20,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -5139,7 +5288,7 @@
       "entryName": "Brosefstalin ",
       "participant": "MurphJR04",
       "score": 255,
-      "rank": 47,
+      "rank": 46,
       "wins": 11,
       "losses": 2,
       "picks": {
@@ -5207,6 +5356,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 34,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 26,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -5215,7 +5369,7 @@
       "entryName": "Andy's 2nd Entry",
       "participant": "Janners05e",
       "score": 246,
-      "rank": 48,
+      "rank": 47,
       "wins": 10,
       "losses": 3,
       "picks": {
@@ -5283,6 +5437,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 26,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 37,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -5291,7 +5450,7 @@
       "entryName": "Drunken Obnoxious Heathen",
       "participant": "jgause0000",
       "score": 241,
-      "rank": 49,
+      "rank": 48,
       "wins": 8,
       "losses": 5,
       "picks": {
@@ -5359,6 +5518,11 @@
           "outcomeId": "3c156c71-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 4,
           "result": "INCORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 16,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -5367,7 +5531,7 @@
       "entryName": "Fire Hank and Todd!!",
       "participant": "mdk518",
       "score": 238,
-      "rank": 50,
+      "rank": 49,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -5440,6 +5604,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 40,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 14,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -5448,7 +5617,7 @@
       "entryName": "Bowling Without My Bucks",
       "participant": "ESPNFAN8487647929",
       "score": 232,
-      "rank": 51,
+      "rank": 50,
       "wins": 8,
       "losses": 6,
       "picks": {
@@ -5521,6 +5690,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 22,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 17,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -5529,7 +5703,7 @@
       "entryName": "Bourbon City Ballers",
       "participant": "Bourbon City Ballers",
       "score": 226,
-      "rank": 52,
+      "rank": 51,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -5602,6 +5776,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 8,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 9,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -5610,7 +5789,7 @@
       "entryName": "Teed Up",
       "participant": "TyHeller",
       "score": 207,
-      "rank": 53,
+      "rank": 52,
       "wins": 9,
       "losses": 5,
       "picks": {
@@ -5683,6 +5862,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 9,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 1,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -5691,7 +5875,7 @@
       "entryName": "Joe's 1st Entry",
       "participant": "espn01956350",
       "score": 202,
-      "rank": 54,
+      "rank": 53,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -5764,6 +5948,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 24,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 9,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -5772,7 +5961,7 @@
       "entryName": "Candace Dickert",
       "participant": "Carl's Stew",
       "score": 200,
-      "rank": 55,
+      "rank": 54,
       "wins": 11,
       "losses": 3,
       "picks": {
@@ -5845,6 +6034,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 45,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 4,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -5853,7 +6047,7 @@
       "entryName": "Travis Wunschel",
       "participant": "twunschel5",
       "score": 183,
-      "rank": 56,
+      "rank": 55,
       "wins": 6,
       "losses": 8,
       "picks": {
@@ -5926,6 +6120,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 40,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 10,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -5934,7 +6133,7 @@
       "entryName": "3 Amigos",
       "participant": "ESPNFAN13228207",
       "score": 172,
-      "rank": 57,
+      "rank": 56,
       "wins": 6,
       "losses": 8,
       "picks": {
@@ -6007,6 +6206,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 44,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 15,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -6015,7 +6219,7 @@
       "entryName": "James' 1st Entry",
       "participant": "James56790",
       "score": 167,
-      "rank": 58,
+      "rank": 57,
       "wins": 7,
       "losses": 4,
       "picks": {
@@ -6073,6 +6277,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 15,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 4,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -6081,7 +6290,7 @@
       "entryName": "Vols to the Wall",
       "participant": "TyHeller",
       "score": 155,
-      "rank": 59,
+      "rank": 58,
       "wins": 8,
       "losses": 6,
       "picks": {
@@ -6154,6 +6363,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 36,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 6,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -6162,7 +6376,7 @@
       "entryName": "Only need 1 entry to win",
       "participant": "espnfan12919522",
       "score": 124,
-      "rank": 60,
+      "rank": 59,
       "wins": 8,
       "losses": 5,
       "picks": {
@@ -6230,6 +6444,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 14,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 1,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -6238,7 +6457,7 @@
       "entryName": "AM Lanorris please stay",
       "participant": "Nomo Bentley",
       "score": 111,
-      "rank": 61,
+      "rank": 60,
       "wins": 10,
       "losses": 4,
       "picks": {
@@ -6311,6 +6530,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 15,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 16,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -6319,7 +6543,7 @@
       "entryName": "Chuckles The Clown",
       "participant": "ESPNFAN9097599532",
       "score": 95,
-      "rank": 62,
+      "rank": 61,
       "wins": 9,
       "losses": 5,
       "picks": {
@@ -6392,6 +6616,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 11,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 13,
+          "result": "UNDECIDED"
         }
       }
     },
@@ -6400,7 +6629,7 @@
       "entryName": "Norman's 1st Entry",
       "participant": "espn68463564",
       "score": 47,
-      "rank": 63,
+      "rank": 62,
       "wins": 7,
       "losses": 7,
       "picks": {
@@ -6473,6 +6702,11 @@
           "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
           "confidence": 14,
           "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 15,
+          "result": "UNDECIDED"
         }
       }
     }
