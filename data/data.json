@@ -2,7 +2,7 @@
   "groupName": "SBFFC COLLEGE BOWL PICK EM' 2026-27",
   "groupId": "c297afa5-b775-4fe3-b9dd-e10f172e84bb",
   "challengeId": 291,
-  "updatedAt": "2026-12-26T23:27:55Z",
+  "updatedAt": "2026-12-27T00:47:18Z",
   "games": [
     {
       "id": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
@@ -1470,7 +1470,7 @@
       "score": 532,
       "rank": 1,
       "wins": 16,
-      "losses": 3,
+      "losses": 4,
       "picks": {
         "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
           "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
@@ -1570,11 +1570,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 28,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 5,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 6,
           "result": "UNDECIDED"
         }
       }
@@ -1586,7 +1591,7 @@
       "score": 500,
       "rank": 2,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -1701,11 +1706,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 13,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 4,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 12,
           "result": "UNDECIDED"
         }
       }
@@ -1717,7 +1727,7 @@
       "score": 499,
       "rank": 3,
       "wins": 15,
-      "losses": 7,
+      "losses": 8,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -1832,11 +1842,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 36,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 15,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 16,
           "result": "UNDECIDED"
         }
       }
@@ -1848,7 +1863,7 @@
       "score": 496,
       "rank": 4,
       "wins": 17,
-      "losses": 5,
+      "losses": 6,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -1963,11 +1978,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 27,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 15,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 31,
           "result": "UNDECIDED"
         }
       }
@@ -1979,7 +1999,7 @@
       "score": 496,
       "rank": 4,
       "wins": 14,
-      "losses": 8,
+      "losses": 9,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -2094,11 +2114,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 40,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 11,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 9,
           "result": "UNDECIDED"
         }
       }
@@ -2110,7 +2135,7 @@
       "score": 491,
       "rank": 6,
       "wins": 18,
-      "losses": 4,
+      "losses": 5,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -2225,11 +2250,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 31,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 12,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 3,
           "result": "UNDECIDED"
         }
       }
@@ -2241,7 +2271,7 @@
       "score": 487,
       "rank": 7,
       "wins": 17,
-      "losses": 4,
+      "losses": 5,
       "picks": {
         "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
           "outcomeId": "d4d9ec31-f1cc-11f1-afa2-c76bb6e63850",
@@ -2351,11 +2381,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 33,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 2,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 22,
           "result": "UNDECIDED"
         }
       }
@@ -2367,7 +2402,7 @@
       "score": 486,
       "rank": 8,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -2482,11 +2517,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 28,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 34,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 15,
           "result": "UNDECIDED"
         }
       }
@@ -2498,7 +2538,7 @@
       "score": 486,
       "rank": 8,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -2613,11 +2653,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 7,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 6,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 3,
           "result": "UNDECIDED"
         }
       }
@@ -2629,7 +2674,7 @@
       "score": 485,
       "rank": 10,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -2744,11 +2789,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 32,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 19,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 18,
           "result": "UNDECIDED"
         }
       }
@@ -2760,7 +2810,7 @@
       "score": 483,
       "rank": 11,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -2875,11 +2925,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 18,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 19,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 8,
           "result": "UNDECIDED"
         }
       }
@@ -2891,7 +2946,7 @@
       "score": 475,
       "rank": 12,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -3006,797 +3061,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 29,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 28,
           "result": "UNDECIDED"
-        }
-      }
-    },
-    {
-      "id": "364ea480-f2fc-11f1-863d-ffd4bd31388d",
-      "entryName": "geoff777",
-      "participant": "geoff777",
-      "score": 467,
-      "rank": 13,
-      "wins": 14,
-      "losses": 8,
-      "picks": {
-        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
-          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
-          "confidence": 33,
-          "result": "INCORRECT"
         },
-        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
-          "confidence": 29,
-          "result": "CORRECT"
-        },
-        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 43,
-          "result": "CORRECT"
-        },
-        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
           "confidence": 3,
-          "result": "INCORRECT"
-        },
-        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 44,
-          "result": "CORRECT"
-        },
-        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 11,
-          "result": "INCORRECT"
-        },
-        "918a84c0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 14,
-          "result": "INCORRECT"
-        },
-        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 47,
-          "result": "CORRECT"
-        },
-        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 34,
-          "result": "CORRECT"
-        },
-        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 31,
-          "result": "CORRECT"
-        },
-        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 46,
-          "result": "CORRECT"
-        },
-        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 13,
-          "result": "INCORRECT"
-        },
-        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 40,
-          "result": "CORRECT"
-        },
-        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 38,
-          "result": "CORRECT"
-        },
-        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 9,
-          "result": "CORRECT"
-        },
-        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 37,
-          "result": "CORRECT"
-        },
-        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "8c2862d2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 10,
-          "result": "INCORRECT"
-        },
-        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "a7deceb1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 25,
-          "result": "INCORRECT"
-        },
-        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "bd948422-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 4,
-          "result": "INCORRECT"
-        },
-        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 15,
-          "result": "CORRECT"
-        },
-        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 18,
-          "result": "CORRECT"
-        },
-        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 36,
-          "result": "CORRECT"
-        },
-        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 39,
-          "result": "UNDECIDED"
-        },
-        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 19,
-          "result": "UNDECIDED"
-        }
-      }
-    },
-    {
-      "id": "e5b2c6b0-f57a-11f1-acaf-950e94d2f80e",
-      "entryName": "Go Gators!",
-      "participant": "butterman75",
-      "score": 465,
-      "rank": 14,
-      "wins": 14,
-      "losses": 8,
-      "picks": {
-        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
-          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
-          "confidence": 47,
-          "result": "INCORRECT"
-        },
-        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "d4d9ec31-f1cc-11f1-afa2-c76bb6e63850",
-          "confidence": 7,
-          "result": "INCORRECT"
-        },
-        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 46,
-          "result": "CORRECT"
-        },
-        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 12,
-          "result": "INCORRECT"
-        },
-        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 45,
-          "result": "CORRECT"
-        },
-        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "677b9ca1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 15,
-          "result": "CORRECT"
-        },
-        "918a84c0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 37,
-          "result": "INCORRECT"
-        },
-        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 44,
-          "result": "CORRECT"
-        },
-        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 43,
-          "result": "CORRECT"
-        },
-        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 30,
-          "result": "CORRECT"
-        },
-        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 42,
-          "result": "CORRECT"
-        },
-        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 20,
-          "result": "INCORRECT"
-        },
-        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 39,
-          "result": "CORRECT"
-        },
-        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 41,
-          "result": "CORRECT"
-        },
-        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 35,
-          "result": "CORRECT"
-        },
-        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "711562e1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 4,
-          "result": "INCORRECT"
-        },
-        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "8c2862d1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 10,
-          "result": "CORRECT"
-        },
-        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "a7deceb1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 16,
-          "result": "INCORRECT"
-        },
-        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "bd948421-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 8,
-          "result": "CORRECT"
-        },
-        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 34,
-          "result": "CORRECT"
-        },
-        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "e15ad761-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 21,
-          "result": "INCORRECT"
-        },
-        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 33,
-          "result": "CORRECT"
-        },
-        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 32,
-          "result": "UNDECIDED"
-        },
-        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 26,
-          "result": "UNDECIDED"
-        }
-      }
-    },
-    {
-      "id": "0ac2f0b0-ee78-11f1-936b-27c09c3bebf2",
-      "entryName": "Tyler Baker",
-      "participant": "TBak3r11",
-      "score": 454,
-      "rank": 15,
-      "wins": 17,
-      "losses": 5,
-      "picks": {
-        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
-          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
-          "confidence": 11,
-          "result": "INCORRECT"
-        },
-        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "d4d9ec31-f1cc-11f1-afa2-c76bb6e63850",
-          "confidence": 15,
-          "result": "INCORRECT"
-        },
-        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 34,
-          "result": "CORRECT"
-        },
-        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 16,
-          "result": "CORRECT"
-        },
-        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 27,
-          "result": "CORRECT"
-        },
-        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "677b9ca1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 5,
-          "result": "CORRECT"
-        },
-        "918a84c0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "918a84c1-f1cd-11f1-a618-ab362c108947",
-          "confidence": 1,
-          "result": "CORRECT"
-        },
-        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 47,
-          "result": "CORRECT"
-        },
-        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "c5be9fb1-f1cd-11f1-a618-ab362c108947",
-          "confidence": 3,
-          "result": "INCORRECT"
-        },
-        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 19,
-          "result": "CORRECT"
-        },
-        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 45,
-          "result": "CORRECT"
-        },
-        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 21,
-          "result": "INCORRECT"
-        },
-        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 33,
-          "result": "CORRECT"
-        },
-        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 36,
-          "result": "CORRECT"
-        },
-        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 20,
-          "result": "CORRECT"
-        },
-        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 46,
-          "result": "CORRECT"
-        },
-        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "8c2862d1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 25,
-          "result": "CORRECT"
-        },
-        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "a7deceb2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 14,
-          "result": "CORRECT"
-        },
-        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "bd948422-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 17,
-          "result": "INCORRECT"
-        },
-        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 32,
-          "result": "CORRECT"
-        },
-        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 28,
-          "result": "CORRECT"
-        },
-        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 26,
-          "result": "CORRECT"
-        },
-        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 35,
-          "result": "UNDECIDED"
-        },
-        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 12,
-          "result": "UNDECIDED"
-        }
-      }
-    },
-    {
-      "id": "a6c188c0-f1d7-11f1-863d-ffd4bd31388d",
-      "entryName": "Desert Sunset",
-      "participant": "mab1888",
-      "score": 452,
-      "rank": 16,
-      "wins": 16,
-      "losses": 6,
-      "picks": {
-        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
-          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
-          "confidence": 12,
-          "result": "INCORRECT"
-        },
-        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "d4d9ec31-f1cc-11f1-afa2-c76bb6e63850",
-          "confidence": 1,
-          "result": "INCORRECT"
-        },
-        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 46,
-          "result": "CORRECT"
-        },
-        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 25,
-          "result": "CORRECT"
-        },
-        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 44,
-          "result": "CORRECT"
-        },
-        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "677b9ca1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 14,
-          "result": "CORRECT"
-        },
-        "918a84c0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 19,
-          "result": "INCORRECT"
-        },
-        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 47,
-          "result": "CORRECT"
-        },
-        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 5,
-          "result": "CORRECT"
-        },
-        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 32,
-          "result": "CORRECT"
-        },
-        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 41,
-          "result": "CORRECT"
-        },
-        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 21,
-          "result": "INCORRECT"
-        },
-        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 24,
-          "result": "CORRECT"
-        },
-        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 38,
-          "result": "CORRECT"
-        },
-        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 35,
-          "result": "CORRECT"
-        },
-        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 13,
-          "result": "CORRECT"
-        },
-        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "8c2862d2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 18,
-          "result": "INCORRECT"
-        },
-        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "a7deceb2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 9,
-          "result": "CORRECT"
-        },
-        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "bd948422-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 11,
-          "result": "INCORRECT"
-        },
-        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 29,
-          "result": "CORRECT"
-        },
-        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 16,
-          "result": "CORRECT"
-        },
-        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 34,
-          "result": "CORRECT"
-        },
-        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 36,
-          "result": "UNDECIDED"
-        },
-        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 31,
-          "result": "UNDECIDED"
-        }
-      }
-    },
-    {
-      "id": "32fd93f0-f64d-11f1-a17c-2bbbf58149aa",
-      "entryName": "3 Amigos",
-      "participant": "ESPNFAN13228207",
-      "score": 451,
-      "rank": 17,
-      "wins": 17,
-      "losses": 5,
-      "picks": {
-        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
-          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
-          "confidence": 46,
-          "result": "INCORRECT"
-        },
-        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
-          "confidence": 40,
-          "result": "CORRECT"
-        },
-        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 31,
-          "result": "CORRECT"
-        },
-        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 11,
-          "result": "CORRECT"
-        },
-        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 47,
-          "result": "CORRECT"
-        },
-        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "677b9ca1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 13,
-          "result": "CORRECT"
-        },
-        "918a84c0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 23,
-          "result": "INCORRECT"
-        },
-        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 41,
-          "result": "CORRECT"
-        },
-        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 24,
-          "result": "CORRECT"
-        },
-        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 33,
-          "result": "CORRECT"
-        },
-        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 18,
-          "result": "CORRECT"
-        },
-        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 4,
-          "result": "INCORRECT"
-        },
-        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 16,
-          "result": "CORRECT"
-        },
-        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 43,
-          "result": "CORRECT"
-        },
-        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 8,
-          "result": "CORRECT"
-        },
-        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 14,
-          "result": "CORRECT"
-        },
-        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "8c2862d2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 29,
-          "result": "INCORRECT"
-        },
-        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "a7deceb1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 9,
-          "result": "INCORRECT"
-        },
-        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "bd948421-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 26,
-          "result": "CORRECT"
-        },
-        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 37,
-          "result": "CORRECT"
-        },
-        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 22,
-          "result": "CORRECT"
-        },
-        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 27,
-          "result": "CORRECT"
-        },
-        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 20,
-          "result": "UNDECIDED"
-        },
-        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 21,
-          "result": "UNDECIDED"
-        }
-      }
-    },
-    {
-      "id": "9b7fc2d0-f63f-11f1-8492-3d4f75a4a4fc",
-      "entryName": "Ds0589",
-      "participant": "Ds0589",
-      "score": 451,
-      "rank": 17,
-      "wins": 18,
-      "losses": 4,
-      "picks": {
-        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
-          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
-          "confidence": 45,
-          "result": "INCORRECT"
-        },
-        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
-          "confidence": 16,
-          "result": "CORRECT"
-        },
-        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 46,
-          "result": "CORRECT"
-        },
-        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 30,
-          "result": "CORRECT"
-        },
-        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 43,
-          "result": "CORRECT"
-        },
-        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 2,
-          "result": "INCORRECT"
-        },
-        "918a84c0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "918a84c1-f1cd-11f1-a618-ab362c108947",
-          "confidence": 1,
-          "result": "CORRECT"
-        },
-        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 47,
-          "result": "CORRECT"
-        },
-        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 9,
-          "result": "CORRECT"
-        },
-        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 15,
-          "result": "CORRECT"
-        },
-        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 40,
-          "result": "CORRECT"
-        },
-        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 10,
-          "result": "INCORRECT"
-        },
-        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 34,
-          "result": "CORRECT"
-        },
-        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 37,
-          "result": "CORRECT"
-        },
-        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 24,
-          "result": "CORRECT"
-        },
-        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 33,
-          "result": "CORRECT"
-        },
-        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "8c2862d2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 29,
-          "result": "INCORRECT"
-        },
-        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "a7deceb2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 6,
-          "result": "CORRECT"
-        },
-        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "bd948421-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 5,
-          "result": "CORRECT"
-        },
-        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 8,
-          "result": "CORRECT"
-        },
-        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 26,
-          "result": "CORRECT"
-        },
-        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 31,
-          "result": "CORRECT"
-        },
-        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 17,
-          "result": "UNDECIDED"
-        },
-        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 11,
           "result": "UNDECIDED"
         }
       }
@@ -3805,9 +3079,9 @@
       "id": "790eb4b0-f331-11f1-8ccb-012f5a1e1299",
       "entryName": "Mike's 1st Entry",
       "participant": "Mister Ach",
-      "score": 449,
-      "rank": 19,
-      "wins": 16,
+      "score": 475,
+      "rank": 12,
+      "wins": 17,
       "losses": 6,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
@@ -3923,11 +3197,832 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059131-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 26,
-          "result": "UNDECIDED"
+          "result": "CORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 27,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 28,
+          "result": "UNDECIDED"
+        }
+      }
+    },
+    {
+      "id": "364ea480-f2fc-11f1-863d-ffd4bd31388d",
+      "entryName": "geoff777",
+      "participant": "geoff777",
+      "score": 467,
+      "rank": 14,
+      "wins": 14,
+      "losses": 9,
+      "picks": {
+        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
+          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
+          "confidence": 33,
+          "result": "INCORRECT"
+        },
+        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
+          "confidence": 29,
+          "result": "CORRECT"
+        },
+        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 43,
+          "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 3,
+          "result": "INCORRECT"
+        },
+        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 44,
+          "result": "CORRECT"
+        },
+        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 11,
+          "result": "INCORRECT"
+        },
+        "918a84c0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
+          "confidence": 14,
+          "result": "INCORRECT"
+        },
+        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 47,
+          "result": "CORRECT"
+        },
+        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
+          "confidence": 34,
+          "result": "CORRECT"
+        },
+        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 31,
+          "result": "CORRECT"
+        },
+        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 46,
+          "result": "CORRECT"
+        },
+        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 13,
+          "result": "INCORRECT"
+        },
+        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 40,
+          "result": "CORRECT"
+        },
+        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 38,
+          "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 9,
+          "result": "CORRECT"
+        },
+        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 37,
+          "result": "CORRECT"
+        },
+        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "8c2862d2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 10,
+          "result": "INCORRECT"
+        },
+        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "a7deceb1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 25,
+          "result": "INCORRECT"
+        },
+        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "bd948422-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 4,
+          "result": "INCORRECT"
+        },
+        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 15,
+          "result": "CORRECT"
+        },
+        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 18,
+          "result": "CORRECT"
+        },
+        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 36,
+          "result": "CORRECT"
+        },
+        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 39,
+          "result": "INCORRECT"
+        },
+        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 19,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 22,
+          "result": "UNDECIDED"
+        }
+      }
+    },
+    {
+      "id": "e5b2c6b0-f57a-11f1-acaf-950e94d2f80e",
+      "entryName": "Go Gators!",
+      "participant": "butterman75",
+      "score": 465,
+      "rank": 15,
+      "wins": 14,
+      "losses": 9,
+      "picks": {
+        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
+          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
+          "confidence": 47,
+          "result": "INCORRECT"
+        },
+        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "d4d9ec31-f1cc-11f1-afa2-c76bb6e63850",
+          "confidence": 7,
+          "result": "INCORRECT"
+        },
+        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 46,
+          "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 12,
+          "result": "INCORRECT"
+        },
+        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 45,
+          "result": "CORRECT"
+        },
+        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "677b9ca1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 15,
+          "result": "CORRECT"
+        },
+        "918a84c0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
+          "confidence": 37,
+          "result": "INCORRECT"
+        },
+        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 44,
+          "result": "CORRECT"
+        },
+        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
+          "confidence": 43,
+          "result": "CORRECT"
+        },
+        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 30,
+          "result": "CORRECT"
+        },
+        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 42,
+          "result": "CORRECT"
+        },
+        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 20,
+          "result": "INCORRECT"
+        },
+        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 39,
+          "result": "CORRECT"
+        },
+        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 41,
+          "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 35,
+          "result": "CORRECT"
+        },
+        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "711562e1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 4,
+          "result": "INCORRECT"
+        },
+        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "8c2862d1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 10,
+          "result": "CORRECT"
+        },
+        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "a7deceb1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 16,
+          "result": "INCORRECT"
+        },
+        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "bd948421-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 8,
+          "result": "CORRECT"
+        },
+        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 34,
+          "result": "CORRECT"
+        },
+        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "e15ad761-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 21,
+          "result": "INCORRECT"
+        },
+        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 33,
+          "result": "CORRECT"
+        },
+        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 32,
+          "result": "INCORRECT"
+        },
+        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 26,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 9,
+          "result": "UNDECIDED"
+        }
+      }
+    },
+    {
+      "id": "0ac2f0b0-ee78-11f1-936b-27c09c3bebf2",
+      "entryName": "Tyler Baker",
+      "participant": "TBak3r11",
+      "score": 454,
+      "rank": 16,
+      "wins": 17,
+      "losses": 6,
+      "picks": {
+        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
+          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
+          "confidence": 11,
+          "result": "INCORRECT"
+        },
+        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "d4d9ec31-f1cc-11f1-afa2-c76bb6e63850",
+          "confidence": 15,
+          "result": "INCORRECT"
+        },
+        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 34,
+          "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 16,
+          "result": "CORRECT"
+        },
+        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 27,
+          "result": "CORRECT"
+        },
+        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "677b9ca1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 5,
+          "result": "CORRECT"
+        },
+        "918a84c0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "918a84c1-f1cd-11f1-a618-ab362c108947",
+          "confidence": 1,
+          "result": "CORRECT"
+        },
+        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 47,
+          "result": "CORRECT"
+        },
+        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "c5be9fb1-f1cd-11f1-a618-ab362c108947",
+          "confidence": 3,
+          "result": "INCORRECT"
+        },
+        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 19,
+          "result": "CORRECT"
+        },
+        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 45,
+          "result": "CORRECT"
+        },
+        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 21,
+          "result": "INCORRECT"
+        },
+        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 33,
+          "result": "CORRECT"
+        },
+        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 36,
+          "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 20,
+          "result": "CORRECT"
+        },
+        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 46,
+          "result": "CORRECT"
+        },
+        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "8c2862d1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 25,
+          "result": "CORRECT"
+        },
+        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "a7deceb2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 14,
+          "result": "CORRECT"
+        },
+        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "bd948422-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 17,
+          "result": "INCORRECT"
+        },
+        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 32,
+          "result": "CORRECT"
+        },
+        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 28,
+          "result": "CORRECT"
+        },
+        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 26,
+          "result": "CORRECT"
+        },
+        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 35,
+          "result": "INCORRECT"
+        },
+        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 12,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 10,
+          "result": "UNDECIDED"
+        }
+      }
+    },
+    {
+      "id": "a6c188c0-f1d7-11f1-863d-ffd4bd31388d",
+      "entryName": "Desert Sunset",
+      "participant": "mab1888",
+      "score": 452,
+      "rank": 17,
+      "wins": 16,
+      "losses": 7,
+      "picks": {
+        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
+          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
+          "confidence": 12,
+          "result": "INCORRECT"
+        },
+        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "d4d9ec31-f1cc-11f1-afa2-c76bb6e63850",
+          "confidence": 1,
+          "result": "INCORRECT"
+        },
+        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 46,
+          "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 25,
+          "result": "CORRECT"
+        },
+        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 44,
+          "result": "CORRECT"
+        },
+        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "677b9ca1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 14,
+          "result": "CORRECT"
+        },
+        "918a84c0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
+          "confidence": 19,
+          "result": "INCORRECT"
+        },
+        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 47,
+          "result": "CORRECT"
+        },
+        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
+          "confidence": 5,
+          "result": "CORRECT"
+        },
+        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 32,
+          "result": "CORRECT"
+        },
+        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 41,
+          "result": "CORRECT"
+        },
+        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 21,
+          "result": "INCORRECT"
+        },
+        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 24,
+          "result": "CORRECT"
+        },
+        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 38,
+          "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 35,
+          "result": "CORRECT"
+        },
+        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 13,
+          "result": "CORRECT"
+        },
+        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "8c2862d2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 18,
+          "result": "INCORRECT"
+        },
+        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "a7deceb2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 9,
+          "result": "CORRECT"
+        },
+        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "bd948422-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 11,
+          "result": "INCORRECT"
+        },
+        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 29,
+          "result": "CORRECT"
+        },
+        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 16,
+          "result": "CORRECT"
+        },
+        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 34,
+          "result": "CORRECT"
+        },
+        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 36,
+          "result": "INCORRECT"
+        },
+        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 31,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 8,
+          "result": "UNDECIDED"
+        }
+      }
+    },
+    {
+      "id": "32fd93f0-f64d-11f1-a17c-2bbbf58149aa",
+      "entryName": "3 Amigos",
+      "participant": "ESPNFAN13228207",
+      "score": 451,
+      "rank": 18,
+      "wins": 17,
+      "losses": 6,
+      "picks": {
+        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
+          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
+          "confidence": 46,
+          "result": "INCORRECT"
+        },
+        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
+          "confidence": 40,
+          "result": "CORRECT"
+        },
+        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 31,
+          "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 11,
+          "result": "CORRECT"
+        },
+        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 47,
+          "result": "CORRECT"
+        },
+        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "677b9ca1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 13,
+          "result": "CORRECT"
+        },
+        "918a84c0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
+          "confidence": 23,
+          "result": "INCORRECT"
+        },
+        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 41,
+          "result": "CORRECT"
+        },
+        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
+          "confidence": 24,
+          "result": "CORRECT"
+        },
+        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 33,
+          "result": "CORRECT"
+        },
+        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 18,
+          "result": "CORRECT"
+        },
+        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 4,
+          "result": "INCORRECT"
+        },
+        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 16,
+          "result": "CORRECT"
+        },
+        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 43,
+          "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 8,
+          "result": "CORRECT"
+        },
+        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 14,
+          "result": "CORRECT"
+        },
+        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "8c2862d2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 29,
+          "result": "INCORRECT"
+        },
+        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "a7deceb1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 9,
+          "result": "INCORRECT"
+        },
+        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "bd948421-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 26,
+          "result": "CORRECT"
+        },
+        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 37,
+          "result": "CORRECT"
+        },
+        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 22,
+          "result": "CORRECT"
+        },
+        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 27,
+          "result": "CORRECT"
+        },
+        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 20,
+          "result": "INCORRECT"
+        },
+        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 21,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 15,
+          "result": "UNDECIDED"
+        }
+      }
+    },
+    {
+      "id": "9b7fc2d0-f63f-11f1-8492-3d4f75a4a4fc",
+      "entryName": "Ds0589",
+      "participant": "Ds0589",
+      "score": 451,
+      "rank": 18,
+      "wins": 18,
+      "losses": 5,
+      "picks": {
+        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
+          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
+          "confidence": 45,
+          "result": "INCORRECT"
+        },
+        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
+          "confidence": 16,
+          "result": "CORRECT"
+        },
+        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 46,
+          "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 30,
+          "result": "CORRECT"
+        },
+        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 43,
+          "result": "CORRECT"
+        },
+        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 2,
+          "result": "INCORRECT"
+        },
+        "918a84c0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "918a84c1-f1cd-11f1-a618-ab362c108947",
+          "confidence": 1,
+          "result": "CORRECT"
+        },
+        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 47,
+          "result": "CORRECT"
+        },
+        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
+          "confidence": 9,
+          "result": "CORRECT"
+        },
+        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 15,
+          "result": "CORRECT"
+        },
+        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 40,
+          "result": "CORRECT"
+        },
+        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 10,
+          "result": "INCORRECT"
+        },
+        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 34,
+          "result": "CORRECT"
+        },
+        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 37,
+          "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 24,
+          "result": "CORRECT"
+        },
+        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 33,
+          "result": "CORRECT"
+        },
+        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "8c2862d2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 29,
+          "result": "INCORRECT"
+        },
+        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "a7deceb2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 6,
+          "result": "CORRECT"
+        },
+        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "bd948421-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 5,
+          "result": "CORRECT"
+        },
+        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 8,
+          "result": "CORRECT"
+        },
+        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 26,
+          "result": "CORRECT"
+        },
+        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 31,
+          "result": "CORRECT"
+        },
+        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 17,
+          "result": "INCORRECT"
+        },
+        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 11,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 3,
           "result": "UNDECIDED"
         }
       }
@@ -3939,7 +4034,7 @@
       "score": 448,
       "rank": 20,
       "wins": 17,
-      "losses": 5,
+      "losses": 6,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -4054,11 +4149,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 12,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 13,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 14,
           "result": "UNDECIDED"
         }
       }
@@ -4070,7 +4170,7 @@
       "score": 443,
       "rank": 21,
       "wins": 15,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
           "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
@@ -4180,11 +4280,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 21,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 22,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 16,
           "result": "UNDECIDED"
         }
       }
@@ -4196,7 +4301,7 @@
       "score": 443,
       "rank": 21,
       "wins": 15,
-      "losses": 7,
+      "losses": 8,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -4311,11 +4416,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 21,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 22,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 16,
           "result": "UNDECIDED"
         }
       }
@@ -4327,7 +4437,7 @@
       "score": 441,
       "rank": 23,
       "wins": 17,
-      "losses": 4,
+      "losses": 5,
       "picks": {
         "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
           "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
@@ -4437,11 +4547,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 29,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 8,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 25,
           "result": "UNDECIDED"
         }
       }
@@ -4453,7 +4568,7 @@
       "score": 430,
       "rank": 24,
       "wins": 14,
-      "losses": 8,
+      "losses": 9,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -4568,11 +4683,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 31,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 11,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 20,
           "result": "UNDECIDED"
         }
       }
@@ -4584,7 +4704,7 @@
       "score": 428,
       "rank": 25,
       "wins": 17,
-      "losses": 5,
+      "losses": 6,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -4699,11 +4819,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 33,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 22,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 24,
           "result": "UNDECIDED"
         }
       }
@@ -4715,7 +4840,7 @@
       "score": 423,
       "rank": 26,
       "wins": 15,
-      "losses": 7,
+      "losses": 8,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -4830,11 +4955,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 5,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 6,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 7,
           "result": "UNDECIDED"
         }
       }
@@ -4846,7 +4976,7 @@
       "score": 422,
       "rank": 27,
       "wins": 15,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
           "outcomeId": "d4d9ec31-f1cc-11f1-afa2-c76bb6e63850",
@@ -4956,11 +5086,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 11,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 8,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 27,
           "result": "UNDECIDED"
         }
       }
@@ -4972,7 +5107,7 @@
       "score": 420,
       "rank": 28,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -5087,11 +5222,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 28,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 21,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 18,
           "result": "UNDECIDED"
         }
       }
@@ -5103,7 +5243,7 @@
       "score": 415,
       "rank": 29,
       "wins": 17,
-      "losses": 5,
+      "losses": 6,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe1-f1cc-11f1-a618-ab362c108947",
@@ -5218,11 +5358,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 27,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 17,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 12,
           "result": "UNDECIDED"
         }
       }
@@ -5234,7 +5379,7 @@
       "score": 413,
       "rank": 30,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -5349,11 +5494,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 22,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 4,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 21,
           "result": "UNDECIDED"
         }
       }
@@ -5365,7 +5515,7 @@
       "score": 412,
       "rank": 31,
       "wins": 18,
-      "losses": 3,
+      "losses": 4,
       "picks": {
         "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
           "outcomeId": "d4d9ec31-f1cc-11f1-afa2-c76bb6e63850",
@@ -5475,11 +5625,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 28,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 24,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 19,
           "result": "UNDECIDED"
         }
       }
@@ -5491,7 +5646,7 @@
       "score": 411,
       "rank": 32,
       "wins": 15,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
           "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
@@ -5601,11 +5756,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 29,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 25,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 9,
           "result": "UNDECIDED"
         }
       }
@@ -5617,7 +5777,7 @@
       "score": 403,
       "rank": 33,
       "wins": 15,
-      "losses": 7,
+      "losses": 8,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -5732,11 +5892,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 21,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 38,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 23,
           "result": "UNDECIDED"
         }
       }
@@ -5748,7 +5913,7 @@
       "score": 399,
       "rank": 34,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -5863,11 +6028,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 26,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 7,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 12,
           "result": "UNDECIDED"
         }
       }
@@ -5879,7 +6049,7 @@
       "score": 397,
       "rank": 35,
       "wins": 17,
-      "losses": 4,
+      "losses": 5,
       "picks": {
         "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
           "outcomeId": "d4d9ec31-f1cc-11f1-afa2-c76bb6e63850",
@@ -5989,11 +6159,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 31,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 15,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 29,
           "result": "UNDECIDED"
         }
       }
@@ -6005,7 +6180,7 @@
       "score": 396,
       "rank": 36,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -6120,11 +6295,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 20,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 6,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 5,
           "result": "UNDECIDED"
         }
       }
@@ -6136,7 +6316,7 @@
       "score": 395,
       "rank": 37,
       "wins": 13,
-      "losses": 9,
+      "losses": 10,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -6251,11 +6431,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 16,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 22,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 17,
           "result": "UNDECIDED"
         }
       }
@@ -6267,7 +6452,7 @@
       "score": 393,
       "rank": 38,
       "wins": 15,
-      "losses": 7,
+      "losses": 8,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -6382,11 +6567,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 22,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 8,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 24,
           "result": "UNDECIDED"
         }
       }
@@ -6398,7 +6588,7 @@
       "score": 387,
       "rank": 39,
       "wins": 14,
-      "losses": 8,
+      "losses": 9,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -6513,11 +6703,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 32,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 11,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 16,
           "result": "UNDECIDED"
         }
       }
@@ -6529,7 +6724,7 @@
       "score": 384,
       "rank": 40,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -6644,10 +6839,287 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 25,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 6,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 17,
+          "result": "UNDECIDED"
+        }
+      }
+    },
+    {
+      "id": "8bf82d80-f3af-11f1-9360-8f96bc0c709c",
+      "entryName": "4th and Grinches",
+      "participant": "Damico Jones",
+      "score": 382,
+      "rank": 41,
+      "wins": 17,
+      "losses": 6,
+      "picks": {
+        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
+          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
+          "confidence": 10,
+          "result": "INCORRECT"
+        },
+        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
+          "confidence": 14,
+          "result": "CORRECT"
+        },
+        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 30,
+          "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 21,
+          "result": "CORRECT"
+        },
+        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 38,
+          "result": "CORRECT"
+        },
+        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 32,
+          "result": "INCORRECT"
+        },
+        "918a84c0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
+          "confidence": 34,
+          "result": "INCORRECT"
+        },
+        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 41,
+          "result": "CORRECT"
+        },
+        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
+          "confidence": 37,
+          "result": "CORRECT"
+        },
+        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 2,
+          "result": "CORRECT"
+        },
+        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 29,
+          "result": "CORRECT"
+        },
+        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 27,
+          "result": "INCORRECT"
+        },
+        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 35,
+          "result": "CORRECT"
+        },
+        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 24,
+          "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 28,
+          "result": "CORRECT"
+        },
+        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 36,
+          "result": "CORRECT"
+        },
+        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "8c2862d1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 3,
+          "result": "CORRECT"
+        },
+        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "a7deceb1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 31,
+          "result": "INCORRECT"
+        },
+        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "bd948422-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 1,
+          "result": "INCORRECT"
+        },
+        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 6,
+          "result": "CORRECT"
+        },
+        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 5,
+          "result": "CORRECT"
+        },
+        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 15,
+          "result": "CORRECT"
+        },
+        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1b059131-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 18,
+          "result": "CORRECT"
+        },
+        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 12,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 25,
+          "result": "UNDECIDED"
+        }
+      }
+    },
+    {
+      "id": "35944860-f621-11f1-88a2-cbc4561fead0",
+      "entryName": "Joshua's 1st Entry",
+      "participant": "hcseagle24",
+      "score": 379,
+      "rank": 42,
+      "wins": 13,
+      "losses": 10,
+      "picks": {
+        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
+          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
+          "confidence": 47,
+          "result": "INCORRECT"
+        },
+        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
+          "confidence": 40,
+          "result": "CORRECT"
+        },
+        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 45,
+          "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 15,
+          "result": "INCORRECT"
+        },
+        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 46,
+          "result": "CORRECT"
+        },
+        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 42,
+          "result": "INCORRECT"
+        },
+        "918a84c0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "918a84c1-f1cd-11f1-a618-ab362c108947",
+          "confidence": 1,
+          "result": "CORRECT"
+        },
+        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 44,
+          "result": "CORRECT"
+        },
+        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "c5be9fb1-f1cd-11f1-a618-ab362c108947",
+          "confidence": 2,
+          "result": "INCORRECT"
+        },
+        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 41,
+          "result": "CORRECT"
+        },
+        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 43,
+          "result": "CORRECT"
+        },
+        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 8,
+          "result": "INCORRECT"
+        },
+        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "23633fe1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 3,
+          "result": "INCORRECT"
+        },
+        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 7,
+          "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 39,
+          "result": "INCORRECT"
+        },
+        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "711562e1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 4,
+          "result": "INCORRECT"
+        },
+        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "8c2862d2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 29,
+          "result": "INCORRECT"
+        },
+        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "a7deceb1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 17,
+          "result": "INCORRECT"
+        },
+        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "bd948421-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 35,
+          "result": "CORRECT"
+        },
+        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 38,
+          "result": "CORRECT"
+        },
+        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 9,
+          "result": "CORRECT"
+        },
+        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 5,
+          "result": "CORRECT"
+        },
+        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1b059131-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 25,
+          "result": "CORRECT"
+        },
+        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 37,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
           "confidence": 6,
           "result": "UNDECIDED"
         }
@@ -6658,9 +7130,9 @@
       "entryName": "NH Shamrocks",
       "participant": "LTRAIN56",
       "score": 378,
-      "rank": 41,
+      "rank": 43,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -6775,11 +7247,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 28,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 4,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 21,
           "result": "UNDECIDED"
         }
       }
@@ -6789,9 +7266,9 @@
       "entryName": "Gerald's 3rd Entry",
       "participant": "gherman8",
       "score": 373,
-      "rank": 42,
+      "rank": 44,
       "wins": 14,
-      "losses": 8,
+      "losses": 9,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe1-f1cc-11f1-a618-ab362c108947",
@@ -6906,142 +7383,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 33,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 6,
           "result": "UNDECIDED"
-        }
-      }
-    },
-    {
-      "id": "8bf82d80-f3af-11f1-9360-8f96bc0c709c",
-      "entryName": "4th and Grinches",
-      "participant": "Damico Jones",
-      "score": 364,
-      "rank": 43,
-      "wins": 16,
-      "losses": 6,
-      "picks": {
-        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
-          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
           "confidence": 10,
-          "result": "INCORRECT"
-        },
-        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
-          "confidence": 14,
-          "result": "CORRECT"
-        },
-        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 30,
-          "result": "CORRECT"
-        },
-        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 21,
-          "result": "CORRECT"
-        },
-        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 38,
-          "result": "CORRECT"
-        },
-        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 32,
-          "result": "INCORRECT"
-        },
-        "918a84c0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 34,
-          "result": "INCORRECT"
-        },
-        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 41,
-          "result": "CORRECT"
-        },
-        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 37,
-          "result": "CORRECT"
-        },
-        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 2,
-          "result": "CORRECT"
-        },
-        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 29,
-          "result": "CORRECT"
-        },
-        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 27,
-          "result": "INCORRECT"
-        },
-        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 35,
-          "result": "CORRECT"
-        },
-        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 24,
-          "result": "CORRECT"
-        },
-        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 28,
-          "result": "CORRECT"
-        },
-        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 36,
-          "result": "CORRECT"
-        },
-        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "8c2862d1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 3,
-          "result": "CORRECT"
-        },
-        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "a7deceb1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 31,
-          "result": "INCORRECT"
-        },
-        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "bd948422-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 1,
-          "result": "INCORRECT"
-        },
-        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 6,
-          "result": "CORRECT"
-        },
-        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 5,
-          "result": "CORRECT"
-        },
-        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 15,
-          "result": "CORRECT"
-        },
-        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1b059131-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 18,
-          "result": "UNDECIDED"
-        },
-        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 12,
           "result": "UNDECIDED"
         }
       }
@@ -7051,9 +7402,9 @@
       "entryName": "DoublePlayPetes ",
       "participant": "colo pete",
       "score": 359,
-      "rank": 44,
+      "rank": 45,
       "wins": 15,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
           "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
@@ -7163,11 +7514,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 16,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 28,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 30,
           "result": "UNDECIDED"
         }
       }
@@ -7177,9 +7533,9 @@
       "entryName": "Joe P",
       "participant": "curb Johnson",
       "score": 358,
-      "rank": 45,
+      "rank": 46,
       "wins": 15,
-      "losses": 7,
+      "losses": 8,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -7294,142 +7650,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 32,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 3,
           "result": "UNDECIDED"
-        }
-      }
-    },
-    {
-      "id": "35944860-f621-11f1-88a2-cbc4561fead0",
-      "entryName": "Joshua's 1st Entry",
-      "participant": "hcseagle24",
-      "score": 354,
-      "rank": 46,
-      "wins": 12,
-      "losses": 10,
-      "picks": {
-        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
-          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
-          "confidence": 47,
-          "result": "INCORRECT"
         },
-        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
-          "confidence": 40,
-          "result": "CORRECT"
-        },
-        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 45,
-          "result": "CORRECT"
-        },
-        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 15,
-          "result": "INCORRECT"
-        },
-        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 46,
-          "result": "CORRECT"
-        },
-        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 42,
-          "result": "INCORRECT"
-        },
-        "918a84c0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "918a84c1-f1cd-11f1-a618-ab362c108947",
-          "confidence": 1,
-          "result": "CORRECT"
-        },
-        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 44,
-          "result": "CORRECT"
-        },
-        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "c5be9fb1-f1cd-11f1-a618-ab362c108947",
-          "confidence": 2,
-          "result": "INCORRECT"
-        },
-        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 41,
-          "result": "CORRECT"
-        },
-        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 43,
-          "result": "CORRECT"
-        },
-        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 8,
-          "result": "INCORRECT"
-        },
-        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "23633fe1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 3,
-          "result": "INCORRECT"
-        },
-        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 7,
-          "result": "CORRECT"
-        },
-        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 39,
-          "result": "INCORRECT"
-        },
-        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "711562e1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 4,
-          "result": "INCORRECT"
-        },
-        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "8c2862d2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 29,
-          "result": "INCORRECT"
-        },
-        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "a7deceb1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 17,
-          "result": "INCORRECT"
-        },
-        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "bd948421-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 35,
-          "result": "CORRECT"
-        },
-        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 38,
-          "result": "CORRECT"
-        },
-        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 9,
-          "result": "CORRECT"
-        },
-        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 5,
-          "result": "CORRECT"
-        },
-        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1b059131-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 25,
-          "result": "UNDECIDED"
-        },
-        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 37,
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 21,
           "result": "UNDECIDED"
         }
       }
@@ -7438,9 +7668,9 @@
       "id": "cf672220-f5e3-11f1-88a2-cbc4561fead0",
       "entryName": "Bowling Without My Bucks",
       "participant": "ESPNFAN8487647929",
-      "score": 347,
+      "score": 348,
       "rank": 47,
-      "wins": 12,
+      "wins": 13,
       "losses": 10,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
@@ -7556,11 +7786,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059131-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 1,
-          "result": "UNDECIDED"
+          "result": "CORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 9,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 12,
           "result": "UNDECIDED"
         }
       }
@@ -7572,7 +7807,7 @@
       "score": 343,
       "rank": 48,
       "wins": 14,
-      "losses": 7,
+      "losses": 8,
       "picks": {
         "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
           "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
@@ -7682,11 +7917,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 10,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 11,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 12,
           "result": "UNDECIDED"
         }
       }
@@ -7698,7 +7938,7 @@
       "score": 341,
       "rank": 49,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -7813,11 +8053,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 32,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 31,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 14,
           "result": "UNDECIDED"
         }
       }
@@ -7829,7 +8074,7 @@
       "score": 338,
       "rank": 50,
       "wins": 16,
-      "losses": 6,
+      "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -7944,11 +8189,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 33,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 34,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 26,
           "result": "UNDECIDED"
         }
       }
@@ -7960,7 +8210,7 @@
       "score": 310,
       "rank": 51,
       "wins": 18,
-      "losses": 4,
+      "losses": 5,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -8075,142 +8325,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 22,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 1,
           "result": "UNDECIDED"
-        }
-      }
-    },
-    {
-      "id": "ef5aaf50-f41e-11f1-acaf-950e94d2f80e",
-      "entryName": "Joe's 1st Entry",
-      "participant": "espn01956350",
-      "score": 300,
-      "rank": 52,
-      "wins": 17,
-      "losses": 5,
-      "picks": {
-        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
-          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
-          "confidence": 30,
-          "result": "INCORRECT"
         },
-        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
-          "confidence": 10,
-          "result": "CORRECT"
-        },
-        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 18,
-          "result": "CORRECT"
-        },
-        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 6,
-          "result": "INCORRECT"
-        },
-        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 46,
-          "result": "CORRECT"
-        },
-        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 11,
-          "result": "INCORRECT"
-        },
-        "918a84c0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "918a84c1-f1cd-11f1-a618-ab362c108947",
-          "confidence": 1,
-          "result": "CORRECT"
-        },
-        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 47,
-          "result": "CORRECT"
-        },
-        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "c5be9fb1-f1cd-11f1-a618-ab362c108947",
-          "confidence": 5,
-          "result": "INCORRECT"
-        },
-        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 20,
-          "result": "CORRECT"
-        },
-        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 25,
-          "result": "CORRECT"
-        },
-        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1061fc12-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 3,
-          "result": "CORRECT"
-        },
-        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 8,
-          "result": "CORRECT"
-        },
-        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 24,
-          "result": "CORRECT"
-        },
-        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 9,
-          "result": "CORRECT"
-        },
-        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 7,
-          "result": "CORRECT"
-        },
-        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "8c2862d1-f1ce-11f1-b291-cf9a77883fca",
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
           "confidence": 2,
-          "result": "CORRECT"
-        },
-        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "a7deceb2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 4,
-          "result": "CORRECT"
-        },
-        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "bd948421-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 12,
-          "result": "CORRECT"
-        },
-        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 35,
-          "result": "CORRECT"
-        },
-        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "e15ad761-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 13,
-          "result": "INCORRECT"
-        },
-        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 29,
-          "result": "CORRECT"
-        },
-        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 14,
-          "result": "UNDECIDED"
-        },
-        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 36,
           "result": "UNDECIDED"
         }
       }
@@ -8219,9 +8343,9 @@
       "id": "6db93e00-f64c-11f1-88a2-cbc4561fead0",
       "entryName": "3 Amigos",
       "participant": "ESPNFAN13228207",
-      "score": 288,
-      "rank": 53,
-      "wins": 11,
+      "score": 302,
+      "rank": 52,
+      "wins": 12,
       "losses": 11,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
@@ -8337,11 +8461,152 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059131-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 14,
-          "result": "UNDECIDED"
+          "result": "CORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 13,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 20,
+          "result": "UNDECIDED"
+        }
+      }
+    },
+    {
+      "id": "ef5aaf50-f41e-11f1-acaf-950e94d2f80e",
+      "entryName": "Joe's 1st Entry",
+      "participant": "espn01956350",
+      "score": 300,
+      "rank": 53,
+      "wins": 17,
+      "losses": 6,
+      "picks": {
+        "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
+          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
+          "confidence": 30,
+          "result": "INCORRECT"
+        },
+        "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
+          "confidence": 10,
+          "result": "CORRECT"
+        },
+        "0523fbb0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 18,
+          "result": "CORRECT"
+        },
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 6,
+          "result": "INCORRECT"
+        },
+        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 46,
+          "result": "CORRECT"
+        },
+        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 11,
+          "result": "INCORRECT"
+        },
+        "918a84c0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "918a84c1-f1cd-11f1-a618-ab362c108947",
+          "confidence": 1,
+          "result": "CORRECT"
+        },
+        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 47,
+          "result": "CORRECT"
+        },
+        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "c5be9fb1-f1cd-11f1-a618-ab362c108947",
+          "confidence": 5,
+          "result": "INCORRECT"
+        },
+        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 20,
+          "result": "CORRECT"
+        },
+        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 25,
+          "result": "CORRECT"
+        },
+        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1061fc12-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 3,
+          "result": "CORRECT"
+        },
+        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 8,
+          "result": "CORRECT"
+        },
+        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 24,
+          "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 9,
+          "result": "CORRECT"
+        },
+        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 7,
+          "result": "CORRECT"
+        },
+        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "8c2862d1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 2,
+          "result": "CORRECT"
+        },
+        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "a7deceb2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 4,
+          "result": "CORRECT"
+        },
+        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "bd948421-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 12,
+          "result": "CORRECT"
+        },
+        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 35,
+          "result": "CORRECT"
+        },
+        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "e15ad761-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 13,
+          "result": "INCORRECT"
+        },
+        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 29,
+          "result": "CORRECT"
+        },
+        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 14,
+          "result": "INCORRECT"
+        },
+        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 36,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 15,
           "result": "UNDECIDED"
         }
       }
@@ -8350,9 +8615,9 @@
       "id": "056b1770-f3e9-11f1-ae74-f1367d701308",
       "entryName": "Drunken Obnoxious Heathen",
       "participant": "jgause0000",
-      "score": 284,
+      "score": 296,
       "rank": 54,
-      "wins": 10,
+      "wins": 11,
       "losses": 11,
       "picks": {
         "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
@@ -8463,11 +8728,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059131-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 12,
-          "result": "UNDECIDED"
+          "result": "CORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 19,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 23,
           "result": "UNDECIDED"
         }
       }
@@ -8479,7 +8749,7 @@
       "score": 281,
       "rank": 55,
       "wins": 14,
-      "losses": 8,
+      "losses": 9,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -8594,127 +8864,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 15,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 16,
           "result": "UNDECIDED"
-        }
-      }
-    },
-    {
-      "id": "7c836030-f95f-11f1-acaf-950e94d2f80e",
-      "entryName": "James' 1st Entry",
-      "participant": "James56790",
-      "score": 264,
-      "rank": 56,
-      "wins": 13,
-      "losses": 6,
-      "picks": {
-        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 13,
-          "result": "CORRECT"
         },
-        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 41,
-          "result": "CORRECT"
-        },
-        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 44,
-          "result": "INCORRECT"
-        },
-        "918a84c0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 22,
-          "result": "INCORRECT"
-        },
-        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
-          "confidence": 35,
-          "result": "CORRECT"
-        },
-        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
-          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
-          "confidence": 43,
-          "result": "CORRECT"
-        },
-        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "e1730fc2-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 10,
-          "result": "INCORRECT"
-        },
-        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
-          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
-          "confidence": 11,
-          "result": "CORRECT"
-        },
-        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1061fc12-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 9,
-          "result": "CORRECT"
-        },
-        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "23633fe1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 7,
-          "result": "INCORRECT"
-        },
-        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 15,
-          "result": "CORRECT"
-        },
-        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 4,
-          "result": "CORRECT"
-        },
-        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "711562e1-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 21,
-          "result": "INCORRECT"
-        },
-        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "8c2862d2-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 6,
-          "result": "INCORRECT"
-        },
-        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "a7deceb2-f1ce-11f1-b291-cf9a77883fca",
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
           "confidence": 17,
-          "result": "CORRECT"
-        },
-        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "bd948421-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 16,
-          "result": "CORRECT"
-        },
-        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
-          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
-          "confidence": 18,
-          "result": "CORRECT"
-        },
-        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
-          "confidence": 19,
-          "result": "CORRECT"
-        },
-        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 23,
-          "result": "CORRECT"
-        },
-        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 24,
-          "result": "UNDECIDED"
-        },
-        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
-          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
-          "confidence": 25,
           "result": "UNDECIDED"
         }
       }
@@ -8723,9 +8882,9 @@
       "id": "0ef5df70-f5e0-11f1-8492-3d4f75a4a4fc",
       "entryName": "Travis Wunschel",
       "participant": "twunschel5",
-      "score": 258,
-      "rank": 57,
-      "wins": 11,
+      "score": 276,
+      "rank": 56,
+      "wins": 12,
       "losses": 11,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
@@ -8841,11 +9000,137 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059131-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 18,
-          "result": "UNDECIDED"
+          "result": "CORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 19,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 20,
+          "result": "UNDECIDED"
+        }
+      }
+    },
+    {
+      "id": "7c836030-f95f-11f1-acaf-950e94d2f80e",
+      "entryName": "James' 1st Entry",
+      "participant": "James56790",
+      "score": 264,
+      "rank": 57,
+      "wins": 13,
+      "losses": 7,
+      "picks": {
+        "347c3120-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 13,
+          "result": "CORRECT"
+        },
+        "4b3db140-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 41,
+          "result": "CORRECT"
+        },
+        "677b7590-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 44,
+          "result": "INCORRECT"
+        },
+        "918a84c0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
+          "confidence": 22,
+          "result": "INCORRECT"
+        },
+        "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
+          "confidence": 35,
+          "result": "CORRECT"
+        },
+        "c5be9fb0-f1cd-11f1-a618-ab362c108947": {
+          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
+          "confidence": 43,
+          "result": "CORRECT"
+        },
+        "e1730fc0-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "e1730fc2-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 10,
+          "result": "INCORRECT"
+        },
+        "f6942650-f1cd-11f1-b291-cf9a77883fca": {
+          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
+          "confidence": 11,
+          "result": "CORRECT"
+        },
+        "1061fc10-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1061fc12-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 9,
+          "result": "CORRECT"
+        },
+        "23633fe0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "23633fe1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 7,
+          "result": "INCORRECT"
+        },
+        "3c156c70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 15,
+          "result": "CORRECT"
+        },
+        "5de98ca0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 4,
+          "result": "CORRECT"
+        },
+        "711562e0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "711562e1-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 21,
+          "result": "INCORRECT"
+        },
+        "8c2862d0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "8c2862d2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 6,
+          "result": "INCORRECT"
+        },
+        "a7deceb0-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "a7deceb2-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 17,
+          "result": "CORRECT"
+        },
+        "bd948420-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "bd948421-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 16,
+          "result": "CORRECT"
+        },
+        "ce964e70-f1ce-11f1-b291-cf9a77883fca": {
+          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
+          "confidence": 18,
+          "result": "CORRECT"
+        },
+        "e15ad760-f1ce-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
+          "confidence": 19,
+          "result": "CORRECT"
+        },
+        "0901e740-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 23,
+          "result": "CORRECT"
+        },
+        "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 24,
+          "result": "INCORRECT"
+        },
+        "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
+          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
+          "confidence": 25,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 26,
           "result": "UNDECIDED"
         }
       }
@@ -8857,7 +9142,7 @@
       "score": 253,
       "rank": 58,
       "wins": 12,
-      "losses": 10,
+      "losses": 11,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -8972,11 +9257,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 26,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 8,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 15,
           "result": "UNDECIDED"
         }
       }
@@ -8985,9 +9275,9 @@
       "id": "9804cab0-f630-11f1-8492-3d4f75a4a4fc",
       "entryName": "AM Lanorris please stay",
       "participant": "Nomo Bentley",
-      "score": 221,
+      "score": 246,
       "rank": 59,
-      "wins": 15,
+      "wins": 16,
       "losses": 7,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
@@ -9103,11 +9393,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059131-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 25,
-          "result": "UNDECIDED"
+          "result": "CORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 26,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 28,
           "result": "UNDECIDED"
         }
       }
@@ -9116,9 +9411,9 @@
       "id": "88165240-f1a8-11f1-9023-ff3398f8d521",
       "entryName": "Only need 1 entry to win",
       "participant": "espnfan12919522",
-      "score": 200,
+      "score": 223,
       "rank": 60,
-      "wins": 13,
+      "wins": 14,
       "losses": 8,
       "picks": {
         "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850": {
@@ -9229,11 +9524,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059131-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 23,
-          "result": "UNDECIDED"
+          "result": "CORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 24,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 25,
           "result": "UNDECIDED"
         }
       }
@@ -9245,7 +9545,7 @@
       "score": 192,
       "rank": 61,
       "wins": 15,
-      "losses": 7,
+      "losses": 8,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
           "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
@@ -9360,11 +9660,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 20,
-          "result": "UNDECIDED"
+          "result": "INCORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 21,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "confidence": 22,
           "result": "UNDECIDED"
         }
       }
@@ -9373,9 +9678,9 @@
       "id": "21652010-f56a-11f1-88a2-cbc4561fead0",
       "entryName": "Norman's 1st Entry",
       "participant": "espn68463564",
-      "score": 162,
+      "score": 185,
       "rank": 62,
-      "wins": 13,
+      "wins": 14,
       "losses": 9,
       "picks": {
         "b5a26fe0-f1cc-11f1-a618-ab362c108947": {
@@ -9491,11 +9796,16 @@
         "1b059130-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "1b059131-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 23,
-          "result": "UNDECIDED"
+          "result": "CORRECT"
         },
         "2fac95c0-f1cf-11f1-afa2-c76bb6e63850": {
           "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
           "confidence": 24,
+          "result": "UNDECIDED"
+        },
+        "45228310-f1cf-11f1-a618-ab362c108947": {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "confidence": 25,
           "result": "UNDECIDED"
         }
       }
